@@ -1,35 +1,38 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR MATE Desktop Environment team
 # This file is distributed under the same license as the mate-system-monitor package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-# Translators:
 # Rihards Priedītis <rprieditis@gmail.com>, 2018
 # Imants Liepiņš <imzzinator@gmail.com>, 2018
 # reki the human <voiceofwise1@gmail.com>, 2019
 # Stefano Karapetsas <stefano@karapetsas.com>, 2022
-# 
+# Rihards Prieditis <rprieditis@gmail.com>, 2026.
+#
+# Translators:
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: mate-system-monitor 1.27.0\n"
-"Report-Msgid-Bugs-To: https://github.com/mate-desktop/mate-system-monitor/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/mate-desktop/mate-system-monitor/"
+"issues\n"
 "POT-Creation-Date: 2023-09-04 20:48+0200\n"
-"PO-Revision-Date: 2018-03-12 08:25+0000\n"
-"Last-Translator: Stefano Karapetsas <stefano@karapetsas.com>, 2022\n"
-"Language-Team: Latvian (https://app.transifex.com/mate/teams/13566/lv/)\n"
+"PO-Revision-Date: 2026-11-30 09:01+0000\n"
+"Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://translate.fedoraproject.org/projects/mate-"
+"desktop/applications/mate-system-monitor/lv/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: lv\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: mate-system-monitor.appdata.xml.in:7 mate-system-monitor.desktop.in.in:3
 msgid "MATE System Monitor"
-msgstr ""
+msgstr "MATE sistēmas pārraugs"
 
 #: mate-system-monitor.appdata.xml.in:8
 msgid "A Process and resource monitor for MATE Desktop"
-msgstr ""
+msgstr "Procesu un resursu pārraugs MATE darbvirsmai"
 
 #: mate-system-monitor.appdata.xml.in:10
 msgid ""
@@ -37,6 +40,9 @@ msgid ""
 "processes on your system. It also provides an overview of available "
 "resources, such as CPU and memory."
 msgstr ""
+"MATE sistēmas pārraugs ļauj grafiski skatīt un pārvaldīt sistēmā darbojošos "
+"procesus. Tas arī sniedz pārskatu par pieejamajiem resursiem, piemēram, CPU "
+"un atmiņu."
 
 #: mate-system-monitor.appdata.xml.in:15
 msgid ""
@@ -44,6 +50,9 @@ msgid ""
 "Desktop Environment. If you would like to know more about MATE and System "
 "Monitor, please visit the project's home page."
 msgstr ""
+"MATE sistēmas pārraugs ir GNOME sistēmas pārrauga atzars un MATE darbvirsmas "
+"vides daļa. Ja vēlaties uzzināt vairāk par MATE un sistēmas pārraugu, lūdzu, "
+"apmeklējiet projekta mājaslapu."
 
 #: mate-system-monitor.desktop.in.in:4 src/callbacks.cpp:229
 #: src/interface.ui:7
@@ -59,22 +68,23 @@ msgstr "Skatīt pašreizējos procesus un pārraudzīt sistēmas stāvokli"
 #: mate-system-monitor.desktop.in.in:15
 msgid "MATE;system;monitor;process;list;view;current;resources;"
 msgstr ""
+"sistēma;pārraugs;process;saraksts;skatīt;pašreizējie;resursi;MATE;system;monitor;process;list;view;current;resources;"
 
 #: org.mate.mate-system-monitor.policy.in.in:11
 msgid "Kill process"
-msgstr ""
+msgstr "Nobeigt procesu"
 
 #: org.mate.mate-system-monitor.policy.in.in:12
 msgid "Privileges are required to control other users' processes"
-msgstr ""
+msgstr "Lai pārvaldītu citu lietotāju procesus, nepieciešamas privilēģijas"
 
 #: org.mate.mate-system-monitor.policy.in.in:22
 msgid "Renice process"
-msgstr ""
+msgstr "Mainīt procesa prioritāti"
 
 #: org.mate.mate-system-monitor.policy.in.in:23
 msgid "Privileges are required to change the priority of processes"
-msgstr ""
+msgstr "Lai mainītu procesu prioritāti, nepieciešamas privilēģijas"
 
 #: src/argv.cpp:21
 msgid "Show the System tab"
@@ -82,15 +92,15 @@ msgstr "Rādīt sistēmas cilni"
 
 #: src/argv.cpp:26
 msgid "Show the Processes tab"
-msgstr ""
+msgstr "Rādīt procesu cilni"
 
 #: src/argv.cpp:31
 msgid "Show the Resources tab"
-msgstr ""
+msgstr "Rādīt resursu cilni"
 
 #: src/argv.cpp:36
 msgid "Show the File Systems tab"
-msgstr ""
+msgstr "Rādīt failsistēmu cilni"
 
 #: src/callbacks.cpp:211
 msgid ""
@@ -99,6 +109,10 @@ msgid ""
 "Software Foundation; either version 2 of the License, or (at your option) "
 "any later version."
 msgstr ""
+"Sistēmas pārraugs ir brīva programmatūra; jūs varat to izplatīt tālāk un/vai "
+"mainīt saskaņā ar GNU Vispārējās publiskās licences noteikumiem, kā to "
+"publicējis Brīvās programmatūras fonds; vai nu Licences 2. versiju, vai (pēc "
+"jūsu izvēles) jebkuru vēlāku versiju."
 
 #: src/callbacks.cpp:215
 msgid ""
@@ -107,6 +121,9 @@ msgid ""
 "or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for"
 " more details."
 msgstr ""
+"Sistēmas pārraugs tiek izplatīts cerībā, ka tas būs noderīgs, taču BEZ "
+"JEBKĀDĀM GARANTIJĀM; pat bez netiešām PĀRDODAMĪBAS vai PIEMĒROTĪBAS "
+"KONKRĒTAM NOLŪKAM garantijām. Sīkāk skatiet GNU Vispārējo publisko licenci."
 
 #: src/callbacks.cpp:219
 msgid ""
@@ -114,10 +131,13 @@ msgid ""
 " System Monitor; if not, write to the Free Software Foundation, Inc., 51 "
 "Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA"
 msgstr ""
+"Jums kopā ar sistēmas pārraugu vajadzēja saņemt GNU Vispārējās publiskās "
+"licences kopiju; ja tā nav, rakstiet Free Software Foundation, Inc., 51 "
+"Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA"
 
 #: src/callbacks.cpp:231
 msgid "About System Monitor"
-msgstr ""
+msgstr "Par sistēmas pārraugu"
 
 #: src/callbacks.cpp:233
 msgid ""
@@ -125,12 +145,17 @@ msgid ""
 "Copyright © 2005-2007 Benoît Dejean\n"
 "Copyright © 2011-2020 MATE developers"
 msgstr ""
+"Autortiesības © 2001-2004 Kevin Vandersloot\n"
+"Autortiesības © 2005-2007 Benoît Dejean\n"
+"Autortiesības © 2011-2020 MATE izstrādātāji"
 
 #: src/callbacks.cpp:240
 msgid "translator-credits"
 msgstr ""
+"Rihards Priedītis <rprieditis@gmail.com>\n"
+"\n"
 "Launchpad Contributions:\n"
-"  Kristaps https://launchpad.net/~retail"
+" Kristaps https://launchpad.net/~retail"
 
 #: src/disks.cpp:404 src/memmaps.cpp:327
 msgid "Device"
@@ -146,7 +171,7 @@ msgstr "Veids"
 
 #: src/disks.cpp:407
 msgid "SubVolume"
-msgstr ""
+msgstr "Apakšsējums"
 
 #: src/disks.cpp:408
 msgid "Total"
@@ -172,7 +197,7 @@ msgstr "Daļa"
 #. percentage property
 #: src/gsm_color_button.c:157
 msgid "Percentage full for pie color pickers"
-msgstr ""
+msgstr "Aizpildījuma procenti apļa diagrammas krāsu izvēlētājiem"
 
 #: src/gsm_color_button.c:164
 msgid "Title"
@@ -180,7 +205,7 @@ msgstr "Virsraksts"
 
 #: src/gsm_color_button.c:165
 msgid "The title of the color selection dialog"
-msgstr "Krāsu izvēles loga virsraksts"
+msgstr "Krāsas izvēles dialoglodziņa virsraksts"
 
 #: src/gsm_color_button.c:166 src/gsm_color_button.c:585
 msgid "Pick a Color"
@@ -192,11 +217,11 @@ msgstr "Pašreizējā krāsa"
 
 #: src/gsm_color_button.c:173
 msgid "The selected color"
-msgstr "Izvēlētā krāsa"
+msgstr "Atlasītā krāsa"
 
 #: src/gsm_color_button.c:180
 msgid "Type of color picker"
-msgstr "Krāsu izvēles tips"
+msgstr "Krāsas izvēlētāja veids"
 
 #: src/gsm_color_button.c:502
 msgid "Received invalid color data\n"
@@ -204,13 +229,13 @@ msgstr "Saņemti nederīgi krāsas dati\n"
 
 #: src/gsm_color_button.c:608
 msgid "Click to set graph colors"
-msgstr "Klikšķiniet, lai iestatītu grafika krāsu"
+msgstr "Noklikšķiniet, lai iestatītu grafika krāsas"
 
 #. xgettext: noun, top level menu.
 #. "File" did not make sense for system-monitor
 #: src/interface.cpp:52
 msgid "_Monitor"
-msgstr "_Pārraugs"
+msgstr "Pā_rraugs"
 
 #: src/interface.cpp:53
 msgid "_Edit"
@@ -226,11 +251,11 @@ msgstr "_Palīdzība"
 
 #: src/interface.cpp:57
 msgid "Search for _Open Files"
-msgstr "Meklēt atvērt_os failus"
+msgstr "Meklēt atvērt_os datnes"
 
 #: src/interface.cpp:58
 msgid "Search for open files"
-msgstr "Meklēt atvērtos failus"
+msgstr "Meklēt atvērtās datnes"
 
 #: src/interface.cpp:59
 msgid "_Quit"
@@ -259,32 +284,32 @@ msgstr "Turpināt procesu, ja tas ir apturēts"
 #: src/interface.cpp:68 src/procdialogs.cpp:113
 msgid "_End Process"
 msgid_plural "_End Processes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "_Beigt procesu"
+msgstr[1] "_Beigt procesus"
+msgstr[2] "_Beigt procesus"
 
 #: src/interface.cpp:69
 msgid "Force process to finish normally"
-msgstr "Piespiest procesu beigties normāli"
+msgstr "Likt procesam beigties normāli"
 
 #: src/interface.cpp:70 src/procdialogs.cpp:107
 msgid "_Kill Process"
 msgid_plural "_Kill Processes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "_Nobeigt procesu"
+msgstr[1] "_Nobeigt procesus"
+msgstr[2] "_Nobeigt procesus"
 
 #: src/interface.cpp:71
 msgid "Force process to finish immediately"
-msgstr "Piespiest procesu beigties nekavējoties"
+msgstr "Likt procesam beigties nekavējoties"
 
 #: src/interface.cpp:72
 msgid "_Change Priority"
-msgstr ""
+msgstr "Mainīt p_rioritāti"
 
 #: src/interface.cpp:73
 msgid "Change the order of priority of process"
-msgstr "Mainīt procesa izpildes prioritāti"
+msgstr "Mainīt procesa prioritāti"
 
 #: src/interface.cpp:74
 msgid "_Preferences"
@@ -304,28 +329,28 @@ msgstr "Atsvaidzināt procesu sarakstu"
 
 #: src/interface.cpp:80
 msgid "_Memory Maps"
-msgstr "At_miņas kartes"
+msgstr "Atmiņas _kartes"
 
 #: src/interface.cpp:81
 msgid "Open the memory maps associated with a process"
-msgstr "Parādīt ar procesu saistīto atmiņas karti"
+msgstr "Atvērt ar procesu saistītās atmiņas kartes"
 
 #. Translators: this means 'Files that are open' (open is no verb here
 #: src/interface.cpp:83
 msgid "Open _Files"
-msgstr "Atvērtie _faili"
+msgstr "Atvērtās _datnes"
 
 #: src/interface.cpp:84
 msgid "View the files opened by a process"
-msgstr "Parādīt procesa atvērtos failus"
+msgstr "Skatīt procesa atvērtās datnes"
 
 #: src/interface.cpp:85
 msgid "_Properties"
-msgstr "_Parametri"
+msgstr "Ī_pašības"
 
 #: src/interface.cpp:86
 msgid "View additional information about a process"
-msgstr ""
+msgstr "Skatīt papildu informāciju par procesu"
 
 #: src/interface.cpp:89
 msgid "_Contents"
@@ -345,19 +370,19 @@ msgstr "Par šo lietotni"
 
 #: src/interface.cpp:97
 msgid "_Dependencies"
-msgstr "_Atkarības"
+msgstr "Atkarī_bas"
 
 #: src/interface.cpp:98
 msgid "Show parent/child relationship between processes"
-msgstr "Parādīt vecāks/bērns saites starp procesiem"
+msgstr "Rādīt vecāka/bērna attiecības starp procesiem"
 
 #: src/interface.cpp:105
 msgid "_Active Processes"
-msgstr "_Aktīvie procesi"
+msgstr "Ak_tīvie procesi"
 
 #: src/interface.cpp:106
 msgid "Show active processes"
-msgstr "Parādīt aktīvos procesus"
+msgstr "Rādīt aktīvos procesus"
 
 #: src/interface.cpp:107
 msgid "A_ll Processes"
@@ -365,70 +390,70 @@ msgstr "V_isi procesi"
 
 #: src/interface.cpp:108
 msgid "Show all processes"
-msgstr "Parādīt visus procesus"
+msgstr "Rādīt visus procesus"
 
 #: src/interface.cpp:109
 msgid "M_y Processes"
-msgstr "M_ani procesi"
+msgstr "_Mani procesi"
 
 #: src/interface.cpp:110
 msgid "Show only user-owned processes"
-msgstr ""
+msgstr "Rādīt tikai lietotājam piederošos procesus"
 
 #: src/interface.cpp:115 src/util.cpp:167
 msgid "Very High"
-msgstr "Ļoti Augsts"
+msgstr "Ļoti augsta"
 
 #: src/interface.cpp:116
 msgid "Set process priority to very high"
-msgstr ""
+msgstr "Iestatīt procesa prioritāti uz ļoti augstu"
 
 #: src/interface.cpp:117 src/util.cpp:169
 msgid "High"
-msgstr "Augsts"
+msgstr "Augsta"
 
 #: src/interface.cpp:118
 msgid "Set process priority to high"
-msgstr ""
+msgstr "Iestatīt procesa prioritāti uz augstu"
 
 #: src/interface.cpp:119 src/util.cpp:171
 msgid "Normal"
-msgstr "Parasts"
+msgstr "Parasta"
 
 #: src/interface.cpp:120
 msgid "Set process priority to normal"
-msgstr ""
+msgstr "Iestatīt procesa prioritāti uz parastu"
 
 #: src/interface.cpp:121 src/util.cpp:173
 msgid "Low"
-msgstr "Zems"
+msgstr "Zema"
 
 #: src/interface.cpp:122
 msgid "Set process priority to low"
-msgstr ""
+msgstr "Iestatīt procesa prioritāti uz zemu"
 
 #: src/interface.cpp:123 src/util.cpp:175
 msgid "Very Low"
-msgstr ""
+msgstr "Ļoti zema"
 
 #: src/interface.cpp:124
 msgid "Set process priority to very low"
-msgstr ""
+msgstr "Iestatīt procesa prioritāti uz ļoti zemu"
 
 #: src/interface.cpp:125
 msgid "Custom"
-msgstr "Pielāgots"
+msgstr "Pielāgota"
 
 #: src/interface.cpp:126
 msgid "Set process priority manually"
-msgstr ""
+msgstr "Iestatīt procesa prioritāti manuāli"
 
 #. Translators: color picker title, %s is CPU, Memory, Swap, Receiving,
 #. Sending
 #: src/interface.cpp:259
 #, c-format
 msgid "Pick a Color for '%s'"
-msgstr ""
+msgstr "Izvēlieties krāsu: '%s'"
 
 #: src/interface.cpp:287 src/procproperties.cpp:153
 msgid "CPU"
@@ -446,7 +471,7 @@ msgstr "Atmiņa"
 
 #: src/interface.cpp:337 src/interface.ui:244
 msgid "Swap"
-msgstr "Maiņvieta"
+msgstr "Maiņatmiņa"
 
 #: src/interface.cpp:365 src/interface.ui:351
 msgid "Receiving"
@@ -470,15 +495,15 @@ msgstr "Procesi"
 
 #: src/interface.ui:140
 msgid "CPU History"
-msgstr "CPU noslodzes vēsture"
+msgstr "CPU vēsture"
 
 #: src/interface.ui:206
 msgid "Memory and Swap History"
-msgstr "Atmiņas un maiņvietas lietojuma vēsture"
+msgstr "Atmiņas un maiņatmiņas vēsture"
 
 #: src/interface.ui:315
 msgid "Network History"
-msgstr "Tīkla noslodzes vēsture"
+msgstr "Tīkla vēsture"
 
 #: src/interface.ui:364
 msgid "Total Received"
@@ -486,7 +511,7 @@ msgstr "Kopā saņemts"
 
 #: src/interface.ui:377
 msgid "Sent"
-msgstr ""
+msgstr "Nosūtīts"
 
 #: src/interface.ui:390
 msgid "Total Sent"
@@ -504,19 +529,19 @@ msgstr "Failsistēmas"
 #, c-format
 msgid "%u second"
 msgid_plural "%u seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%u sekunde"
+msgstr[1] "%u sekundes"
+msgstr[2] "%u sekunžu"
 
 #: src/load-graph.cpp:349
 msgid "not available"
-msgstr ""
+msgstr "nav pieejams"
 
 #. xgettext: 540MiB (53 %) of 1.0 GiB
 #: src/load-graph.cpp:352
 #, c-format
 msgid "%s (%.1f%%) of %s"
-msgstr ""
+msgstr "%s (%.1f%%) no %s"
 
 #: src/load-graph.cpp:603 src/load-graph.cpp:610 src/util.cpp:506
 #, c-format
@@ -530,7 +555,7 @@ msgstr "Kļūda"
 #: src/lsof.cpp:124
 #, c-format
 msgid "'%s' is not a valid Perl regular expression."
-msgstr ""
+msgstr "'%s' nav derīga Perl regulārā izteiksme."
 
 #: src/lsof.cpp:270
 msgid "Process"
@@ -542,12 +567,12 @@ msgstr "PID"
 
 #: src/lsof.cpp:292 src/memmaps.cpp:305
 msgid "Filename"
-msgstr "Faila nosaukums"
+msgstr "Datnes nosaukums"
 
 #. gtk_window_set_modal(GTK_WINDOW(dialog), TRUE);
 #: src/lsof.cpp:309
 msgid "Search for Open Files"
-msgstr "Meklēt atvērtos failus"
+msgstr "Meklēt atvērtās datnes"
 
 #: src/lsof.cpp:336
 msgid "_Name contains:"
@@ -556,11 +581,11 @@ msgstr "_Nosaukums satur:"
 #. The default accelerator collides with the default close accelerator.
 #: src/lsof.cpp:357
 msgid "C_lear"
-msgstr "At_saukt"
+msgstr "No_tīrīt"
 
 #: src/lsof.cpp:361
 msgid "Case insensitive matching"
-msgstr "Lielo-mazo burtu nejutīgs meklējums"
+msgstr "Reģistrnejutīga atbilstība"
 
 #: src/lsof.cpp:369
 msgid "S_earch results:"
@@ -594,29 +619,29 @@ msgstr "VA nobīde"
 #. it has been allocated
 #: src/memmaps.cpp:317
 msgid "Private clean"
-msgstr "Tīrā privātā"
+msgstr "Privātā neizmainītā"
 
 #. xgettext: memory that has been modified since it
 #. has been allocated
 #: src/memmaps.cpp:320
 msgid "Private dirty"
-msgstr "Aizņemtā privātā"
+msgstr "Privātā izmainītā"
 
 #. xgettext: shared memory that has not been modified
 #. since it has been allocated
 #: src/memmaps.cpp:323
 msgid "Shared clean"
-msgstr "Brīvā koplietotā"
+msgstr "Koplietotā neizmainītā"
 
 #. xgettext: shared memory that has been modified
 #. since it has been allocated
 #: src/memmaps.cpp:326
 msgid "Shared dirty"
-msgstr "Aizņemtā koplietotā"
+msgstr "Koplietotā izmainītā"
 
 #: src/memmaps.cpp:328
 msgid "Inode"
-msgstr "Inode"
+msgstr "I-mezgls"
 
 #: src/memmaps.cpp:432
 msgid "Memory Maps"
@@ -625,15 +650,15 @@ msgstr "Atmiņas kartes"
 #: src/memmaps.cpp:444
 #, c-format
 msgid "_Memory maps for process \"%s\" (PID %u):"
-msgstr "At_miņas kartes procesam \"%s\" (PID %u):"
+msgstr "Procesa \"%s\" (PID %u) atmiņas _kartes:"
 
 #: src/openfiles.cpp:38
 msgid "file"
-msgstr "fails"
+msgstr "datne"
 
 #: src/openfiles.cpp:40
 msgid "pipe"
-msgstr "caurule"
+msgstr "cauruļvads"
 
 #: src/openfiles.cpp:42
 msgid "IPv6 network connection"
@@ -645,11 +670,11 @@ msgstr "IPv4 tīkla savienojums"
 
 #: src/openfiles.cpp:46
 msgid "local socket"
-msgstr "lokāla ligzda"
+msgstr "lokālā ligzda"
 
 #: src/openfiles.cpp:48
 msgid "unknown type"
-msgstr "nezināmais tips"
+msgstr "nezināms veids"
 
 #. Translators: "FD" here means "File Descriptor". Please use
 #. a very short translation if possible, and at most
@@ -664,30 +689,33 @@ msgstr "Objekts"
 
 #: src/openfiles.cpp:328
 msgid "Open Files"
-msgstr "Atvērtie faili"
+msgstr "Atvērt datnes"
 
 #: src/openfiles.cpp:349
 #, c-format
 msgid "_Files opened by process \"%s\" (PID %u):"
-msgstr "Procesa \"%s atvērtie _faili (PID %u):"
+msgstr "Procesa \"%s\" (PID %u) atvērtās _datnes:"
 
 #: src/org.mate.system-monitor.gschema.xml.in:6
 msgid "Main window size and position in the form (width, height, xpos, ypos)"
 msgstr ""
+"Galvenā loga izmērs un novietojums formā (platums, augstums, xpoz, ypoz)"
 
 #: src/org.mate.system-monitor.gschema.xml.in:10
 msgid ""
 "If TRUE, main window will open maximized, and saved size and position values"
 " are ignored."
 msgstr ""
+"Ja TRUE, galvenais logs tiks atvērts maksimizēts, un saglabātās izmēra un "
+"novietojuma vērtības tiks ignorētas."
 
 #: src/org.mate.system-monitor.gschema.xml.in:14
 msgid "Show process dependencies in tree form"
-msgstr "Palaižot rādīt procesa atkarību koka kolonnu"
+msgstr "Rādīt procesu atkarības koka veidā"
 
 #: src/org.mate.system-monitor.gschema.xml.in:18
 msgid "Solaris mode for CPU percentage"
-msgstr "Solaris režīms CPU noslogojumam"
+msgstr "Solaris režīms CPU procentiem"
 
 #: src/org.mate.system-monitor.gschema.xml.in:19
 msgid ""
@@ -695,14 +723,17 @@ msgid ""
 "is divided by the total number of CPUs. Otherwise, it operates in 'Irix "
 "mode'."
 msgstr ""
+"Ja TRUE, sistēmas pārraugs darbojas 'Solaris režīmā', kurā uzdevuma CPU "
+"lietojums tiek dalīts ar kopējo CPU skaitu. Citādi tas darbojas 'Irix "
+"režīmā'."
 
 #: src/org.mate.system-monitor.gschema.xml.in:23
 msgid "Enable/Disable smooth refresh"
-msgstr "Aktivizēt/deaktivizēt gludeno atjaunināšanu"
+msgstr "Iespējot/atspējot gludu atsvaidzināšanu"
 
 #: src/org.mate.system-monitor.gschema.xml.in:27
 msgid "Show warning dialog when killing processes"
-msgstr "Parādīt brīdinājumu, pirms nogalināt procesus"
+msgstr "Rādīt brīdinājuma dialoglodziņu, nobeidzot procesus"
 
 #: src/org.mate.system-monitor.gschema.xml.in:31
 msgid "Time in milliseconds between updates of the process view"
@@ -710,11 +741,11 @@ msgstr "Laiks milisekundēs starp procesu skata atjauninājumiem"
 
 #: src/org.mate.system-monitor.gschema.xml.in:35
 msgid "Time in milliseconds between updates of the graphs"
-msgstr "Laiks milisekundēs starp atjauninājumiem grafā"
+msgstr "Laiks milisekundēs starp grafiku atjauninājumiem"
 
 #: src/org.mate.system-monitor.gschema.xml.in:39
 msgid "Whether information about all file systems should be displayed"
-msgstr ""
+msgstr "Vai rādīt informāciju par visām failsistēmām"
 
 #: src/org.mate.system-monitor.gschema.xml.in:40
 msgid ""
@@ -722,22 +753,25 @@ msgid ""
 "'autofs' and 'procfs'). Useful for getting a list of all currently mounted "
 "file systems."
 msgstr ""
+"Vai rādīt informāciju par visām failsistēmām (ieskaitot tādus veidus kā "
+"'autofs' un 'procfs'). Noderīgi, lai iegūtu visu pašlaik montēto failsistēmu "
+"sarakstu."
 
 #: src/org.mate.system-monitor.gschema.xml.in:44
 msgid "Time in milliseconds between updates of the devices list"
-msgstr "Laiks milisekundēs starp atjauninājumiem ierīču sarakstā"
+msgstr "Laiks milisekundēs starp ierīču saraksta atjauninājumiem"
 
 #: src/org.mate.system-monitor.gschema.xml.in:48
 msgid ""
 "Determines which processes to show by default. 0 is All, 1 is user, and 2 is"
 " active"
 msgstr ""
-"Noskaidro, kuru procesu parādīt kā noklusēto. 0 ir visi, 1 ir lietotāja, un "
-"2 ir aktīvie"
+"Nosaka, kurus procesus rādīt pēc noklusējuma. 0 — visus, 1 — lietotāja, 2 — "
+"aktīvos"
 
 #: src/org.mate.system-monitor.gschema.xml.in:52
 msgid "Saves the currently viewed tab"
-msgstr "Saglābāt tekošo cilni"
+msgstr "Saglabā pašlaik skatīto cilni"
 
 #: src/org.mate.system-monitor.gschema.xml.in:53
 msgid ""
@@ -779,31 +813,31 @@ msgstr ""
 #: src/org.mate.system-monitor.gschema.xml.in:177
 #: src/org.mate.system-monitor.gschema.xml.in:181
 msgid "Default graph CPU color"
-msgstr ""
+msgstr "Noklusējuma CPU grafika krāsa"
 
 #: src/org.mate.system-monitor.gschema.xml.in:81
 msgid "Default graph cpu color"
-msgstr "Noklusētā cpu grafika krāsa"
+msgstr "Noklusējuma CPU grafika krāsa"
 
 #: src/org.mate.system-monitor.gschema.xml.in:185
 msgid "Default graph memory color"
-msgstr ""
+msgstr "Noklusējuma atmiņas grafika krāsa"
 
 #: src/org.mate.system-monitor.gschema.xml.in:189
 msgid "Default graph swap color"
-msgstr "Noklusēta maiņvietas grafika krāsa"
+msgstr "Noklusējuma maiņatmiņas grafika krāsa"
 
 #: src/org.mate.system-monitor.gschema.xml.in:193
 msgid "Default graph incoming network traffic color"
-msgstr "Noklusētā ienākošās tīkla plūsmas grafika krāsa"
+msgstr "Noklusējuma ienākošās tīkla datplūsmas grafika krāsa"
 
 #: src/org.mate.system-monitor.gschema.xml.in:197
 msgid "Default graph outgoing network traffic color"
-msgstr "Noklusētā izejošās tīkla plūsmas grafika krāsa"
+msgstr "Noklusējuma izejošās tīkla datplūsmas grafika krāsa"
 
 #: src/org.mate.system-monitor.gschema.xml.in:202
 msgid "Show network traffic in bits"
-msgstr ""
+msgstr "Rādīt tīkla datplūsmu bitos"
 
 #: src/org.mate.system-monitor.gschema.xml.in:212
 msgid "Process view sort column"
@@ -819,229 +853,229 @@ msgstr "Procesu skata kārtošanas secība"
 
 #: src/org.mate.system-monitor.gschema.xml.in:224
 msgid "Width of process 'Name' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Nosaukums' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:228
 msgid "Show process 'Name' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Nosaukums'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:232
 msgid "Width of process 'User' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Lietotājs' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:236
 msgid "Show process 'User' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Lietotājs'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:240
 msgid "Width of process 'Status' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Statuss' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:244
 msgid "Show process 'Status' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Statuss'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:248
 msgid "Width of process 'Virtual Memory' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Virtuālā atmiņa' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:252
 msgid "Show process 'Virtual Memory' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Virtuālā atmiņa'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:256
 msgid "Width of process 'Resident Memory' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Rezidentā atmiņa' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:260
 msgid "Show process 'Resident Memory' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Rezidentā atmiņa'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:264
 msgid "Width of process 'Writable Memory' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Rakstāmā atmiņa' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:268
 msgid "Show process 'Writable Memory' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Rakstāmā atmiņa'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:272
 msgid "Width of process 'Shared Memory' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Koplietotā atmiņa' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:276
 msgid "Show process 'Shared Memory' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Koplietotā atmiņa'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:280
 msgid "Width of process 'X Server Memory' column"
-msgstr ""
+msgstr "Procesa kolonnas 'X servera atmiņa' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:284
 msgid "Show process 'X Server Memory' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'X servera atmiņa'"
 
 #. makepot: remove comment
 #: src/org.mate.system-monitor.gschema.xml.in:289
 msgid "Width of process '% CPU' column"
-msgstr ""
+msgstr "Procesa kolonnas '% CPU' platums"
 
 #. makepot: remove comment
 #: src/org.mate.system-monitor.gschema.xml.in:294
 msgid "Show process '% CPU' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu '% CPU'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:298
 msgid "Width of process 'CPU Time' column"
-msgstr ""
+msgstr "Procesa kolonnas 'CPU laiks' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:302
 msgid "Show process 'CPU Time' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'CPU laiks'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:306
 msgid "Width of process 'Started' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Palaists' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:310
 msgid "Show process 'Started' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Palaists'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:314
 msgid "Width of process 'Nice' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Nice' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:318
 msgid "Show process 'Nice' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Nice'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:322
 msgid "Width of process 'ID' column"
-msgstr ""
+msgstr "Procesa kolonnas 'ID' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:326
 msgid "Show process 'ID' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'ID'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:330
 msgid "Width of process 'Security Context' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Drošības konteksts' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:334
 msgid "Show process 'Security Context' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Drošības konteksts'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:338
 msgid "Width of process 'Command Line' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Komandrinda' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:342
 msgid "Show process 'Command Line' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Komandrinda'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:346
 msgid "Width of process 'Memory' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Atmiņa' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:350
 msgid "Show process 'Memory' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Atmiņa'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:354
 msgid "Width of process 'Waiting Channel' column"
-msgstr "Procesa 'gaidīšanas kanāla' kolonnas platums"
+msgstr "Procesa kolonnas 'Gaidīšanas kanāls' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:358
 msgid "Show process 'Waiting Channel' column on startup"
-msgstr "Palaižot rādīt procesa 'gaidīšanas kanāla' kolonnu"
+msgstr "Palaižot rādīt procesa kolonnu 'Gaidīšanas kanāls'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:362
 msgid "Width of process 'Control Group' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Vadības grupa' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:366
 msgid "Show process 'Control Group' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Vadības grupa'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:370
 msgid "Width of process 'Unit' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Vienība' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:374
 msgid "Show process 'Unit' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Vienība'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:378
 msgid "Width of process 'Session' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Sesija' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:382
 msgid "Show process 'Session' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Sesija'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:386
 msgid "Width of process 'Seat' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Vieta' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:390
 msgid "Show process 'Seat' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Vieta'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:394
 msgid "Width of process 'Owner' column"
-msgstr ""
+msgstr "Procesa kolonnas 'Īpašnieks' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:398
 msgid "Show process 'Owner' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Īpašnieks'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:402
 msgid "Width of process “Disk Write Total” column"
-msgstr ""
+msgstr "Procesa kolonnas 'Kopā rakstīts diskā' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:406
 msgid "Show process “Disk Write Total” column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Kopā rakstīts diskā'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:410
 msgid "Width of process “Disk Read Total” column"
-msgstr ""
+msgstr "Procesa kolonnas 'Kopā lasīts no diska' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:414
 msgid "Show process “Disk Read Total” column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Kopā lasīts no diska'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:418
 msgid "Width of process “Disk Read” column"
-msgstr ""
+msgstr "Procesa kolonnas 'Lasīšana no diska' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:422
 msgid "Show process “Disk Read” column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Lasīšana no diska'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:426
 msgid "Width of process “Disk Write” column"
-msgstr ""
+msgstr "Procesa kolonnas 'Rakstīšana diskā' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:430
 msgid "Show process “Disk Write” column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Rakstīšana diskā'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:434
 msgid "Width of process “Priority” column"
-msgstr ""
+msgstr "Procesa kolonnas 'Prioritāte' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:438
 msgid "Show process “Priority” column on startup"
-msgstr ""
+msgstr "Palaižot rādīt procesa kolonnu 'Prioritāte'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:444
 msgid "Disk view sort column"
-msgstr ""
+msgstr "Disku skata kārtošanas kolonna"
 
 #: src/org.mate.system-monitor.gschema.xml.in:448
 msgid "Disk view sort order"
-msgstr ""
+msgstr "Disku skata kārtošanas secība"
 
 #: src/org.mate.system-monitor.gschema.xml.in:452
 msgid "Disk view columns order"
@@ -1049,83 +1083,83 @@ msgstr "Disku skata kolonnu secība"
 
 #: src/org.mate.system-monitor.gschema.xml.in:456
 msgid "Width of disk view 'Device' column"
-msgstr ""
+msgstr "Disku skata kolonnas 'Ierīce' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:460
 msgid "Show disk view 'Device' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt disku skata kolonnu 'Ierīce'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:464
 msgid "Width of disk view 'Directory' column"
-msgstr ""
+msgstr "Disku skata kolonnas 'Mape' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:468
 msgid "Show disk view 'Directory' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt disku skata kolonnu 'Mape'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:472
 msgid "Width of disk view 'Type' column"
-msgstr ""
+msgstr "Disku skata kolonnas 'Veids' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:476
 msgid "Show disk view 'Type' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt disku skata kolonnu 'Veids'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:480
 msgid "Width of disk view 'SubVol' column"
-msgstr ""
+msgstr "Disku skata kolonnas 'Apakšsējums' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:484
 msgid "Show disk view 'SubVol' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt disku skata kolonnu 'Apakšsējums'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:488
 msgid "Width of disk view 'Total' column"
-msgstr ""
+msgstr "Disku skata kolonnas 'Kopā' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:492
 msgid "Show disk view 'Total' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt disku skata kolonnu 'Kopā'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:496
 msgid "Width of disk view 'Free' column"
-msgstr ""
+msgstr "Disku skata kolonnas 'Brīvs' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:500
 msgid "Show disk view 'Free' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt disku skata kolonnu 'Brīvs'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:504
 msgid "Width of disk view 'Available' column"
-msgstr ""
+msgstr "Disku skata kolonnas 'Pieejams' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:508
 msgid "Show disk view 'Available' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt disku skata kolonnu 'Pieejams'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:512
 msgid "Width of disk view 'Used' column"
-msgstr ""
+msgstr "Disku skata kolonnas 'Izmantots' platums"
 
 #: src/org.mate.system-monitor.gschema.xml.in:516
 msgid "Show disk view 'Used' column on startup"
-msgstr ""
+msgstr "Palaižot rādīt disku skata kolonnu 'Izmantots'"
 
 #: src/org.mate.system-monitor.gschema.xml.in:522
 msgid "Memory map sort column"
-msgstr ""
+msgstr "Atmiņas karšu kārtošanas kolonna"
 
 #: src/org.mate.system-monitor.gschema.xml.in:526
 msgid "Memory map sort order"
-msgstr ""
+msgstr "Atmiņas karšu kārtošanas secība"
 
 #: src/org.mate.system-monitor.gschema.xml.in:532
 msgid "Open files sort column"
-msgstr ""
+msgstr "Atvērto datņu kārtošanas kolonna"
 
 #: src/org.mate.system-monitor.gschema.xml.in:536
 msgid "Open files sort order"
-msgstr ""
+msgstr "Atvērto datņu kārtošanas secība"
 
 #: src/preferences.ui:18
 msgid "System Monitor Preferences"
@@ -1137,19 +1171,19 @@ msgstr "Uzvedība"
 
 #: src/preferences.ui:135 src/preferences.ui:372 src/preferences.ui:498
 msgid "_Update interval in seconds:"
-msgstr "Atja_unošanas intervāls sekundēs:"
+msgstr "Atja_unināšanas intervāls sekundēs:"
 
 #: src/preferences.ui:165
 msgid "Enable _smooth refresh"
-msgstr "Aktivizēt gludeno at_svaidzinājumu"
+msgstr "Iespējot gludu at_svaidzināšanu"
 
 #: src/preferences.ui:180
 msgid "Alert before ending or _killing processes"
-msgstr "Parādīt brīdinājumu, beidzot vai _nobeidzot procesus"
+msgstr "Brīdināt pirms procesu beigšanas vai nobei_gšanas"
 
 #: src/preferences.ui:195
 msgid "_Divide CPU usage by CPU count"
-msgstr ""
+msgstr "_Dalīt CPU lietojumu ar CPU skaitu"
 
 #: src/preferences.ui:232 src/preferences.ui:567
 msgid "Information Fields"
@@ -1157,7 +1191,7 @@ msgstr "Informācijas lauki"
 
 #: src/preferences.ui:258
 msgid "Process i_nformation shown in list:"
-msgstr "Sarakstā redzamās i_nformācijas lauki:"
+msgstr "Sarakstā rādītā procesu i_nformācija:"
 
 #: src/preferences.ui:338
 msgid "Graphs"
@@ -1165,15 +1199,15 @@ msgstr "Grafiki"
 
 #: src/preferences.ui:402
 msgid "_Show network speed in bits"
-msgstr ""
+msgstr "_Rādīt tīkla ātrumu bitos"
 
 #: src/preferences.ui:528
 msgid "Show _all file systems"
-msgstr ""
+msgstr "Rādīt _visas failsistēmas"
 
 #: src/preferences.ui:594
 msgid "File system i_nformation shown in list:"
-msgstr "Sarakstā redzamās failsistēmas i_nformācija:"
+msgstr "Sarakstā rādītā failsistēmu i_nformācija:"
 
 #: src/procactions.cpp:77
 #, c-format
@@ -1181,6 +1215,8 @@ msgid ""
 "Cannot change the priority of process with PID %d to %d.\n"
 "%s"
 msgstr ""
+"Neizdevās mainīt procesa ar PID %d prioritāti uz %d.\n"
+"%s"
 
 #: src/procactions.cpp:157
 #, c-format
@@ -1188,30 +1224,32 @@ msgid ""
 "Cannot kill process with PID %d with signal %d.\n"
 "%s"
 msgstr ""
+"Neizdevās nobeigt procesu ar PID %d ar signālu %d.\n"
+"%s"
 
 #. xgettext: primary alert message for killing single process
 #: src/procdialogs.cpp:80
 #, c-format
 msgid "Are you sure you want to kill the selected process “%s” (PID: %u)?"
-msgstr ""
+msgstr "Vai tiešām vēlaties nobeigt atlasīto procesu “%s” (PID: %u)?"
 
 #. xgettext: primary alert message for ending single process
 #: src/procdialogs.cpp:85
 #, c-format
 msgid "Are you sure you want to end the selected process “%s” (PID: %u)?"
-msgstr ""
+msgstr "Vai tiešām vēlaties beigt atlasīto procesu “%s” (PID: %u)?"
 
 #. xgettext: primary alert message for killing multiple processes
 #: src/procdialogs.cpp:92
 #, c-format
 msgid "Are you sure you want to kill the %d selected processes?"
-msgstr ""
+msgstr "Vai tiešām vēlaties nobeigt %d atlasītos procesus?"
 
 #. xgettext: primary alert message for ending multiple processes
 #: src/procdialogs.cpp:96
 #, c-format
 msgid "Are you sure you want to end the %d selected processes?"
-msgstr ""
+msgstr "Vai tiešām vēlaties beigt %d atlasītos procesus?"
 
 #. xgettext: secondary alert message
 #: src/procdialogs.cpp:104
@@ -1219,6 +1257,8 @@ msgid ""
 "Killing a process may destroy data, break the session or introduce a "
 "security risk. Only unresponsive processes should be killed."
 msgstr ""
+"Procesa nobeigšana var iznīcināt datus, sabojāt sesiju vai radīt drošības "
+"risku. Nobeigt vajadzētu tikai procesus, kas nereaģē."
 
 #. xgettext: secondary alert message
 #: src/procdialogs.cpp:110
@@ -1226,21 +1266,23 @@ msgid ""
 "Ending a process may destroy data, break the session or introduce a security"
 " risk. Only unresponsive processes should be ended."
 msgstr ""
+"Procesa beigšana var iznīcināt datus, sabojāt sesiju vai radīt drošības "
+"risku. Beigt vajadzētu tikai procesus, kas nereaģē."
 
 #: src/procdialogs.cpp:148 src/procdialogs.cpp:247
 #, c-format
 msgid "(%s Priority)"
-msgstr ""
+msgstr "(%s prioritāte)"
 
 #: src/procdialogs.cpp:197
 #, c-format
 msgid "Change Priority of Process “%s” (PID: %u)"
-msgstr ""
+msgstr "Mainīt procesa “%s” (PID: %u) prioritāti"
 
 #: src/procdialogs.cpp:200
 #, c-format
 msgid "Change Priority of %d Selected Processes"
-msgstr ""
+msgstr "Mainīt %d atlasīto procesu prioritāti"
 
 #: src/procdialogs.cpp:214
 msgid "Change _Priority"
@@ -1248,7 +1290,7 @@ msgstr "Mainīt _prioritāti"
 
 #: src/procdialogs.cpp:237
 msgid "_Nice value:"
-msgstr "_Jaukuma vērtība:"
+msgstr "_Nice vērtība:"
 
 #: src/procdialogs.cpp:252
 msgid "Note:"
@@ -1259,8 +1301,8 @@ msgid ""
 "The priority of a process is given by its nice value. A lower nice value "
 "corresponds to a higher priority."
 msgstr ""
-"Procesa prioritāte tiek veidota izmantojot šo jaukuma vērtību. Zemāka "
-"jaukuma vērtība dod augstāku prioritāti."
+"Procesa prioritāti nosaka tā nice vērtība. Zemāka nice vērtība atbilst "
+"augstākai prioritātei."
 
 #: src/procdialogs.cpp:423
 msgid "Icon"
@@ -1284,7 +1326,7 @@ msgstr "Virtuālā atmiņa"
 
 #: src/proctable.cpp:257 src/procproperties.cpp:145
 msgid "Resident Memory"
-msgstr "Pastāvīgā atmiņa"
+msgstr "Rezidentā atmiņa"
 
 #: src/proctable.cpp:258 src/procproperties.cpp:146
 msgid "Writable Memory"
@@ -1313,7 +1355,7 @@ msgstr "Palaists"
 
 #: src/proctable.cpp:264 src/procproperties.cpp:156
 msgid "Nice"
-msgstr "Jaukums"
+msgstr "Nice"
 
 #: src/proctable.cpp:265 src/procproperties.cpp:158
 msgid "ID"
@@ -1335,15 +1377,15 @@ msgstr "Gaidīšanas kanāls"
 
 #: src/proctable.cpp:271 src/procproperties.cpp:162
 msgid "Control Group"
-msgstr ""
+msgstr "Vadības grupa"
 
 #: src/proctable.cpp:272
 msgid "Unit"
-msgstr ""
+msgstr "Vienība"
 
 #: src/proctable.cpp:273
 msgid "Session"
-msgstr ""
+msgstr "Sesija"
 
 #. TRANSLATORS: Seat = i.e. the physical seat the session of the process
 #. belongs to, only
@@ -1351,7 +1393,7 @@ msgstr ""
 #. http://en.wikipedia.org/wiki/Multiseat_configuration
 #: src/proctable.cpp:276
 msgid "Seat"
-msgstr ""
+msgstr "Vieta"
 
 #: src/proctable.cpp:277
 msgid "Owner"
@@ -1359,19 +1401,19 @@ msgstr "Īpašnieks"
 
 #: src/proctable.cpp:278 src/procproperties.cpp:151
 msgid "Disk Read Total"
-msgstr ""
+msgstr "Kopā lasīts no diska"
 
 #: src/proctable.cpp:279 src/procproperties.cpp:152
 msgid "Disk Write Total"
-msgstr ""
+msgstr "Kopā rakstīts diskā"
 
 #: src/proctable.cpp:280
 msgid "Disk Read"
-msgstr ""
+msgstr "Lasīšana no diska"
 
 #: src/proctable.cpp:281
 msgid "Disk Write"
-msgstr ""
+msgstr "Rakstīšana diskā"
 
 #: src/proctable.cpp:282 src/procproperties.cpp:157
 msgid "Priority"
@@ -1380,7 +1422,7 @@ msgstr "Prioritāte"
 #: src/proctable.cpp:1180
 #, c-format
 msgid "Load averages for the last 1, 5, 15 minutes: %0.2f, %0.2f, %0.2f"
-msgstr "Vidēja slodze par pēdējām 1, 5, 15 minūtēm: %0.2f, %0.2f, %0.2f"
+msgstr "Vidējā noslodze pēdējās 1, 5, 15 minūtēs: %0.2f, %0.2f, %0.2f"
 
 #: src/procproperties.cpp:114 src/procproperties.cpp:123
 #: src/procproperties.cpp:159 src/procproperties.cpp:162 src/util.cpp:390
@@ -1390,25 +1432,25 @@ msgstr "N/P"
 
 #: src/procproperties.cpp:270
 msgid "Process Properties"
-msgstr ""
+msgstr "Procesa īpašības"
 
 #: src/procproperties.cpp:290
 #, c-format
 msgid "Properties of process \"%s\" (PID %u):"
-msgstr ""
+msgstr "Procesa \"%s\" (PID %u) īpašības:"
 
 #. Translators: The first string parameter is release version (codename),
 #. * the second one is the architecture, 32 or 64-bit
 #: src/sysinfo.cpp:82
 #, c-format
 msgid "Release %s %s"
-msgstr ""
+msgstr "Laidiens %s %s"
 
 #. Translators: The string parameter is the architecture, 32 or 64-bit
 #: src/sysinfo.cpp:89
 #, c-format
 msgid "%s Version"
-msgstr ""
+msgstr "%s versija"
 
 #. Translators: The string parameter is release version (codename)
 #: src/sysinfo.cpp:94
@@ -1421,7 +1463,7 @@ msgstr "Laidiens %s"
 #: src/sysinfo.cpp:137
 #, c-format
 msgid "%d-bit"
-msgstr ""
+msgstr "%d bitu"
 
 #: src/sysinfo.cpp:298
 msgid "Unknown"
@@ -1452,12 +1494,12 @@ msgstr "Procesors:"
 
 #: src/sysinfo.cpp:1016
 msgid "Graphics:"
-msgstr ""
+msgstr "Grafika:"
 
 #. disk space section
 #: src/sysinfo.cpp:1021
 msgid "System Status"
-msgstr ""
+msgstr "Sistēmas statuss"
 
 #: src/sysinfo.cpp:1026
 msgid "Available disk space:"
@@ -1465,27 +1507,27 @@ msgstr "Pieejamā diska vieta:"
 
 #: src/util.cpp:31
 msgid "Today %l:%M %p"
-msgstr "Šodien %l:%M %p"
+msgstr "Šodien %H:%M"
 
 #: src/util.cpp:33
 msgid "Yesterday %l:%M %p"
-msgstr "Vakar %I:%M %p"
+msgstr "Vakar %H:%M"
 
 #: src/util.cpp:35
 msgid "%a %l:%M %p"
-msgstr "%a %l:%M %p"
+msgstr "%a %H:%M"
 
 #: src/util.cpp:37
 msgid "%b %d %l:%M %p"
-msgstr "%d %b %l:%M %p"
+msgstr "%d.%m. %H:%M"
 
 #: src/util.cpp:39
 msgid "%b %d %Y"
-msgstr "%d %b %Y"
+msgstr "%d.%m.%Y"
 
 #: src/util.cpp:57
 msgid "Running"
-msgstr "Strādā"
+msgstr "Darbojas"
 
 #: src/util.cpp:61
 msgid "Stopped"
@@ -1501,13 +1543,13 @@ msgstr "Nepārtraucams"
 
 #: src/util.cpp:73
 msgid "Sleeping"
-msgstr "Guļošs"
+msgstr "Guļ"
 
 #. xgettext: weeks, days
 #: src/util.cpp:128
 #, c-format
 msgid "%uw%ud"
-msgstr "%uw%ud"
+msgstr "%unēd%ud"
 
 #. xgettext: days, hours (0 -> 23)
 #: src/util.cpp:132

@@ -3,46 +3,50 @@
 # Imants Liepiņš <imzzinator@gmail.com>, 2018
 # Stefano Karapetsas <stefano@karapetsas.com>, 2019
 # Rihards Priedītis <rprieditis@gmail.com>, 2025
-# 
+# Rihards Prieditis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2022-10-29 15:31+0200\n"
-"PO-Revision-Date: 2018-10-05 17:10+0000\n"
-"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2025\n"
-"Language-Team: Latvian (https://app.transifex.com/mate/teams/13566/lv/)\n"
+"PO-Revision-Date: 2026-11-30 09:01+0000\n"
+"Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://translate.fedoraproject.org/projects/mate-"
+"desktop/help-documentation/mate-system-monitor-help/lv/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: lv\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
 msgctxt "_"
 msgid "translator-credits"
 msgstr ""
+"Rihards Priedītis <rprieditis@gmail.com>\n"
+"\n"
 "Launchpad Contributions:\n"
 "  Kristaps https://launchpad.net/~retail"
 
 #. (itstool) path: articleinfo/title
 #: C/index.docbook:23
 msgid "System Monitor Manual V2.3"
-msgstr ""
+msgstr "Sistēmas pārrauga rokasgrāmata V2.3"
 
 #. (itstool) path: articleinfo/copyright
 #: C/index.docbook:25
 msgid "<year>2015-2020</year> <holder>MATE Documentation Project</holder>"
-msgstr ""
+msgstr "<year>2015-2020</year> <holder>MATE dokumentācijas projekts</holder>"
 
 #. (itstool) path: articleinfo/copyright
 #: C/index.docbook:28
 msgid "<year>2009</year> <holder>Paul Cutler</holder>"
-msgstr ""
+msgstr "<year>2009</year> <holder>Paul Cutler</holder>"
 
 #. (itstool) path: articleinfo/copyright
 #: C/index.docbook:32
 msgid "<year>2004</year> <holder>Sun Microsystems</holder>"
-msgstr ""
+msgstr "<year>2004</year> <holder>Sun Microsystems</holder>"
 
 #. (itstool) path: articleinfo/copyright
 #: C/index.docbook:36
@@ -50,19 +54,21 @@ msgid ""
 "<year>2001</year> <year>2002</year> <year>2004</year> <holder>Bill "
 "Day</holder>"
 msgstr ""
+"<year>2001</year> <year>2002</year> <year>2004</year> <holder>Bill Day</"
+"holder>"
 
 #. (itstool) path: publisher/publishername
 #. (itstool) path: revdescription/para
 #: C/index.docbook:51 C/index.docbook:113
 msgid "MATE Documentation Project"
-msgstr ""
+msgstr "MATE dokumentācijas projekts"
 
 #. (itstool) path: publisher/publishername
 #. (itstool) path: revdescription/para
 #: C/index.docbook:54 C/index.docbook:123 C/index.docbook:131
 #: C/index.docbook:140 C/index.docbook:150
 msgid "GNOME Documentation Project"
-msgstr ""
+msgstr "GNOME dokumentācijas projekts"
 
 #. (itstool) path: authorgroup/author
 #: C/index.docbook:63
@@ -70,6 +76,8 @@ msgid ""
 "<firstname>MATE Documentation Project</firstname> <surname/> <affiliation> "
 "<orgname>MATE Desktop</orgname> </affiliation>"
 msgstr ""
+"<firstname>MATE dokumentācijas projekts</firstname> <surname/> <affiliation> "
+"<orgname>MATE darbvirsma</orgname> </affiliation>"
 
 #. (itstool) path: authorgroup/author
 #: C/index.docbook:70
@@ -77,6 +85,8 @@ msgid ""
 "<firstname>Sun</firstname> <surname>GNOME Documentation Team</surname> "
 "<affiliation><orgname>Sun Microsystems</orgname></affiliation>"
 msgstr ""
+"<firstname>Sun</firstname> <surname>GNOME dokumentācijas komanda</surname> "
+"<affiliation><orgname>Sun Microsystems</orgname></affiliation>"
 
 #. (itstool) path: authorgroup/author
 #: C/index.docbook:75
@@ -84,6 +94,8 @@ msgid ""
 "<firstname>Bill</firstname> <surname>Day</surname> "
 "<affiliation><address><email>billday@bellatlantic.net</email></address></affiliation>"
 msgstr ""
+"<firstname>Bill</firstname> <surname>Day</surname> <affiliation><address>"
+"<email>billday@bellatlantic.net</email></address></affiliation>"
 
 #. (itstool) path: authorgroup/author
 #: C/index.docbook:80
@@ -92,11 +104,14 @@ msgid ""
 "<orgname>GNOME Documentation Project</orgname> "
 "<address><email>pcutler@foresightlinux.org</email></address> </affiliation>"
 msgstr ""
+"<firstname>Paul</firstname> <surname>Cutler</surname> <affiliation> <orgname>"
+"GNOME dokumentācijas projekts</orgname> <address><email>"
+"pcutler@foresightlinux.org</email></address> </affiliation>"
 
 #. (itstool) path: revdescription/para
 #: C/index.docbook:112
 msgid "MATE Documentation Team"
-msgstr "MATE Dokumentācijas Komanda"
+msgstr "MATE dokumentācijas komanda"
 
 #. (itstool) path: revhistory/revision
 #: C/index.docbook:108
@@ -104,11 +119,13 @@ msgid ""
 "<revnumber>System Monitor Manual V2.3</revnumber> <date>July 2015</date> "
 "<_:revdescription-1/>"
 msgstr ""
+"<revnumber>Sistēmas pārrauga rokasgrāmata V2.3</revnumber> <date>2015. gada "
+"jūlijs</date> <_:revdescription-1/>"
 
 #. (itstool) path: revdescription/para
 #: C/index.docbook:120
 msgid "Paul Cutler <email>pcutler@foresightlinux.org</email>"
-msgstr ""
+msgstr "Paul Cutler <email>pcutler@foresightlinux.org</email>"
 
 #. (itstool) path: revhistory/revision
 #: C/index.docbook:116
@@ -116,11 +133,13 @@ msgid ""
 "<revnumber>System Monitor Manual V2.2;</revnumber> <date>March 2009</date> "
 "<_:revdescription-1/>"
 msgstr ""
+"<revnumber>Sistēmas pārrauga rokasgrāmata V2.2;</revnumber> <date>2009. gada "
+"marts</date> <_:revdescription-1/>"
 
 #. (itstool) path: revdescription/para
 #: C/index.docbook:130
 msgid "Sun GNOME Documentation Team"
-msgstr ""
+msgstr "Sun GNOME dokumentācijas komanda"
 
 #. (itstool) path: revhistory/revision
 #: C/index.docbook:126
@@ -128,11 +147,13 @@ msgid ""
 "<revnumber>System Monitor Manual V2.1</revnumber> <date>February 2004</date>"
 " <_:revdescription-1/>"
 msgstr ""
+"<revnumber>Sistēmas pārrauga rokasgrāmata V2.1</revnumber> <date>2004. gada "
+"februāris</date> <_:revdescription-1/>"
 
 #. (itstool) path: revdescription/para
 #: C/index.docbook:138 C/index.docbook:147
 msgid "Bill Day <email>billday@bellatlantic.net</email>"
-msgstr ""
+msgstr "Bill Day <email>billday@bellatlantic.net</email>"
 
 #. (itstool) path: revhistory/revision
 #: C/index.docbook:134
@@ -140,6 +161,8 @@ msgid ""
 "<revnumber>System Monitor Manual V2.0</revnumber> <date>November 2002</date>"
 " <_:revdescription-1/>"
 msgstr ""
+"<revnumber>Sistēmas pārrauga rokasgrāmata V2.0</revnumber> <date>2002. gada "
+"novembris</date> <_:revdescription-1/>"
 
 #. (itstool) path: revhistory/revision
 #: C/index.docbook:143
@@ -147,16 +170,18 @@ msgid ""
 "<revnumber>Procman Manual V0.11</revnumber> <date>January 2002</date> "
 "<_:revdescription-1/>"
 msgstr ""
+"<revnumber>Procman rokasgrāmata V0.11</revnumber> <date>2002. gada janvāris</"
+"date> <_:revdescription-1/>"
 
 #. (itstool) path: articleinfo/releaseinfo
 #: C/index.docbook:155
 msgid "This manual describes version 1.10.0 of System Monitor."
-msgstr ""
+msgstr "Šajā rokasgrāmatā aprakstīta Sistēmas pārrauga versija 1.10.0."
 
 #. (itstool) path: legalnotice/title
 #: C/index.docbook:160
 msgid "Feedback"
-msgstr ""
+msgstr "Atsauksmes"
 
 #. (itstool) path: legalnotice/para
 #: C/index.docbook:161
@@ -166,6 +191,9 @@ msgid ""
 "url=\"help:mate-user-guide/feedback\" type=\"help\">MATE Feedback "
 "Page</ulink>."
 msgstr ""
+"Lai ziņotu par kļūdu vai ieteiktu uzlabojumu lietotnei Sistēmas pārraugs vai "
+"šai rokasgrāmatai, izpildiet norādījumus <ulink url=\"help:mate-user-guide/"
+"feedback\" type=\"help\">MATE atsauksmju lapā</ulink>."
 
 #. (itstool) path: abstract/para
 #: C/index.docbook:169
@@ -174,21 +202,24 @@ msgid ""
 "network, and memory activities as well as a way for viewing and stopping "
 "system processes."
 msgstr ""
+"Sistēmas pārraugs nodrošina grafisku lietotāja saskarni CPU, tīkla un "
+"atmiņas darbības pārraudzībai, kā arī iespēju skatīt un apturēt sistēmas "
+"procesus."
 
 #. (itstool) path: article/indexterm
 #: C/index.docbook:177
 msgid "<primary>System Monitor</primary>"
-msgstr ""
+msgstr "<primary>Sistēmas pārraugs</primary>"
 
 #. (itstool) path: article/indexterm
 #: C/index.docbook:180
 msgid "<primary>mate-system-monitor</primary>"
-msgstr ""
+msgstr "<primary>mate-system-monitor</primary>"
 
 #. (itstool) path: article/indexterm
 #: C/index.docbook:183
 msgid "<primary>procman</primary>"
-msgstr ""
+msgstr "<primary>procman</primary>"
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:190
@@ -203,46 +234,50 @@ msgid ""
 "system resources, and file systems. You can also use <application>System "
 "Monitor</application> to modify the behavior of your system."
 msgstr ""
+"Lietotne <application>Sistēmas pārraugs</application> ļauj apskatīt sistēmas "
+"pamatinformāciju un pārraudzīt sistēmas procesus, sistēmas resursu lietojumu "
+"un datņu sistēmas. Ar <application>Sistēmas pārraugu</application> var arī "
+"mainīt sistēmas darbību."
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:194
 msgid ""
 "The <application>System Monitor</application> window contains four tabbed "
 "sections:"
-msgstr ""
+msgstr "<application>Sistēmas pārrauga</application> logā ir četras cilnes:"
 
 #. (itstool) path: varlistentry/term
 #. (itstool) path: listitem/para
 #: C/index.docbook:199 C/index.docbook:367
 msgid "<guilabel>System</guilabel>"
-msgstr ""
+msgstr "<guilabel>Sistēma</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:203
 msgid ""
 "Displays various basic information about the computer's hardware and "
 "software."
-msgstr ""
+msgstr "Parāda dažādu pamata informāciju par datora aparatūru un programmatūru."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:206
 msgid "Distribution"
-msgstr ""
+msgstr "Distribūcija"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:212
 msgid "Distribution version"
-msgstr ""
+msgstr "Distribūcijas versija"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:215
 msgid "Linux Kernel version"
-msgstr ""
+msgstr "Linux kodola versija"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:218
 msgid "MATE version"
-msgstr ""
+msgstr "MATE versija"
 
 #. (itstool) path: varlistentry/term
 #. (itstool) path: listitem/para
@@ -253,29 +288,29 @@ msgstr "Aparatūra"
 #. (itstool) path: listitem/para
 #: C/index.docbook:230
 msgid "Installed memory"
-msgstr ""
+msgstr "Instalētā atmiņa"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:233
 msgid "Processors and speeds"
-msgstr ""
+msgstr "Procesori un to frekvences"
 
 #. (itstool) path: varlistentry/term
 #. (itstool) path: listitem/para
 #: C/index.docbook:239 C/index.docbook:440
 msgid "System Status"
-msgstr ""
+msgstr "Sistēmas statuss"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:245
 msgid "Currently available disk space"
-msgstr ""
+msgstr "Pašlaik pieejamā diska vieta"
 
 #. (itstool) path: varlistentry/term
 #. (itstool) path: listitem/para
 #: C/index.docbook:254 C/index.docbook:375
 msgid "<guilabel>Processes</guilabel>"
-msgstr ""
+msgstr "<guilabel>Procesi</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:258
@@ -284,66 +319,69 @@ msgid ""
 "Provides detailed information about individual processes, and enables you to"
 " control active processes."
 msgstr ""
+"Rāda aktīvos procesus un to, kā procesi saistīti cits ar citu. Sniedz sīku "
+"informāciju par atsevišķiem procesiem un ļauj vadīt aktīvos procesus."
 
 #. (itstool) path: varlistentry/term
 #. (itstool) path: listitem/para
 #: C/index.docbook:264 C/index.docbook:383
 msgid "<guilabel>Resources</guilabel>"
-msgstr ""
+msgstr "<guilabel>Resursi</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:268
 msgid "Displays the current usage of the following system resources:"
-msgstr ""
+msgstr "Rāda šādu sistēmas resursu pašreizējo lietojumu:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:273
 msgid "CPU (central processing unit) time"
-msgstr ""
+msgstr "CPU (centrālā procesora) laiks"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:278
 msgid "Memory and swap space"
-msgstr ""
+msgstr "Atmiņa un maiņatmiņa"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:283
 msgid "Network usage"
-msgstr ""
+msgstr "Tīkla lietojums"
 
 #. (itstool) path: varlistentry/term
 #. (itstool) path: listitem/para
 #: C/index.docbook:291 C/index.docbook:391 C/index.docbook:1505
 msgid "<guilabel>File Systems</guilabel>"
-msgstr ""
+msgstr "<guilabel>Failsistēmas</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:295
 msgid ""
 "Lists all mounted file systems along with basic information about each."
 msgstr ""
+"Uzskaita visas montētās datņu sistēmas un pamatinformāciju par katru no tām."
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:305
 msgid "Getting Started"
-msgstr ""
+msgstr "Darba sākšana"
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:309
 msgid "To Start System Monitor"
-msgstr ""
+msgstr "Sistēmas pārrauga palaišana"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:310
 msgid ""
 "You can start <application>System Monitor</application> in the following "
 "ways:"
-msgstr ""
+msgstr "<application>Sistēmas pārraugu</application> var palaist šādi:"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:313
 msgid "<guimenu>Applications</guimenu> menu"
-msgstr ""
+msgstr "Izvēlne <guimenu>Lietotnes</guimenu>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:315
@@ -351,6 +389,8 @@ msgid ""
 "Choose <menuchoice><guimenu>System Tools</guimenu> <guimenuitem>MATE System "
 "Monitor</guimenuitem></menuchoice>."
 msgstr ""
+"Izvēlieties <menuchoice><guimenu>Sistēmas rīki</guimenu> <guimenuitem>MATE "
+"sistēmas pārraugs</guimenuitem></menuchoice>."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:321
@@ -360,12 +400,12 @@ msgstr "Komandrinda"
 #. (itstool) path: listitem/para
 #: C/index.docbook:323
 msgid "Execute the following command: <command>mate-system-monitor</command>"
-msgstr ""
+msgstr "Izpildiet komandu <command>mate-system-monitor</command>"
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:331
 msgid "When You Start System Monitor"
-msgstr ""
+msgstr "Palaižot Sistēmas pārraugu"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:332
@@ -373,11 +413,13 @@ msgid ""
 "When you start <application>System Monitor</application>, the following "
 "window is displayed:"
 msgstr ""
+"Palaižot <application>Sistēmas pārraugu</application>, tiek parādīts šāds "
+"logs:"
 
 #. (itstool) path: figure/title
 #: C/index.docbook:336
 msgid "System Monitor Window"
-msgstr ""
+msgstr "Sistēmas pārrauga logs"
 
 #. (itstool) path: imageobject/imagedata
 #. This is a reference to an external file such as an image or video. When
@@ -390,6 +432,8 @@ msgid ""
 "external ref='figures/mate-system-monitor_window.png' "
 "md5='0a938d7d8c6910fdc96cb845f6e2af74'"
 msgstr ""
+"external ref='figures/mate-system-monitor_window.png' "
+"md5='0a938d7d8c6910fdc96cb845f6e2af74'"
 
 #. (itstool) path: screenshot/mediaobject
 #: C/index.docbook:338
@@ -398,18 +442,21 @@ msgid ""
 "format=\"PNG\"/> </imageobject> <textobject> <phrase>Shows System Monitor "
 "main window.</phrase> </textobject>"
 msgstr ""
+"<imageobject> <imagedata fileref=\"figures/mate-system-monitor_window.png\" "
+"format=\"PNG\"/> </imageobject> <textobject> <phrase>Sistēmas pārrauga "
+"galvenais logs.</phrase> </textobject>"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:347
 msgid ""
 "The <application>System Monitor</application> window contains the following "
 "elements:"
-msgstr ""
+msgstr "<application>Sistēmas pārrauga</application> logā ir šādi elementi:"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:352
 msgid "Menubar"
-msgstr ""
+msgstr "Izvēlņu josla"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:354
@@ -417,11 +464,13 @@ msgid ""
 "The menus on the menubar contain all the commands that you need to work with"
 " <application>System Monitor</application>."
 msgstr ""
+"Izvēļņu joslas izvēlnēs ir visas komandas, kas vajadzīgas darbam ar "
+"<application>Sistēmas pārraugu</application>."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:360
 msgid "Display area"
-msgstr ""
+msgstr "Attēlošanas apgabals"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:362
@@ -429,6 +478,8 @@ msgid ""
 "The display area contains the system monitor information. The display area "
 "contains the following tabbed sections:"
 msgstr ""
+"Attēlošanas apgabalā redzama sistēmas pārrauga informācija. Attēlošanas "
+"apgabalā ir šādas cilnes:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:370
@@ -436,6 +487,8 @@ msgid ""
 "Contains a list of basic system properties, such as system software versions"
 " and hardware specifications and status."
 msgstr ""
+"Satur sistēmas pamatīpašību sarakstu, piemēram, sistēmas programmatūras "
+"versijas, aparatūras specifikācijas un stāvokli."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:378
@@ -443,6 +496,8 @@ msgid ""
 "Contains a list of processes organized as a table, a list of load averages "
 "over the past few minutes, and an <guibutton>End Process</guibutton> button."
 msgstr ""
+"Satur procesu tabulu, vidējās noslodzes vērtības pēdējās dažās minūtēs un "
+"pogu <guibutton>Beigt procesu</guibutton>."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:386
@@ -451,16 +506,18 @@ msgid ""
 "Swap History</guilabel> graph, and a <guilabel>Network History</guilabel> "
 "graph."
 msgstr ""
+"Satur grafiku <guilabel>CPU vēsture</guilabel>, grafiku <guilabel>Atmiņas un "
+"maiņatmiņas vēsture</guilabel> un grafiku <guilabel>Tīkla vēsture</guilabel>."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:394
 msgid "Contains a table of currently mounted file systems."
-msgstr ""
+msgstr "Satur tabulu ar pašlaik montētajām datņu sistēmām."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:402
 msgid "Statusbar"
-msgstr ""
+msgstr "Statusa josla"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:404
@@ -469,16 +526,18 @@ msgid ""
 "Monitor</application> activity and contextual information about the menu "
 "items."
 msgstr ""
+"Statusa joslā redzama informācija par pašreizējo <application>Sistēmas "
+"pārrauga</application> darbību un paskaidrojumi par izvēlņu vienumiem."
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:418
 msgid "Usage"
-msgstr "Izmantojums"
+msgstr "Lietojums"
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:421
 msgid "To Display Basic System Information"
-msgstr ""
+msgstr "Sistēmas pamatinformācijas parādīšana"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:422
@@ -486,6 +545,8 @@ msgid ""
 "To display basic system information, select the <guilabel>System</guilabel> "
 "tab."
 msgstr ""
+"Lai parādītu sistēmas pamatinformāciju, atlasiet cilni <guilabel>Sistēma</"
+"guilabel>."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:425
@@ -493,22 +554,24 @@ msgid ""
 "In the <guilabel>System</guilabel> tab, information is organized into three "
 "groups:"
 msgstr ""
+"Cilnē <guilabel>Sistēma</guilabel> informācija ir sakārtota trīs grupās:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:430
 msgid "System Information"
-msgstr ""
+msgstr "Sistēmas informācija"
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:448
 msgid "To Display the Process List"
-msgstr ""
+msgstr "Procesu saraksta parādīšana"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:449
 msgid ""
 "To display the process list, select the <guilabel>Processes</guilabel> tab."
 msgstr ""
+"Lai parādītu procesu sarakstu, atlasiet cilni <guilabel>Procesi</guilabel>."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:452
@@ -521,6 +584,11 @@ msgid ""
 "<guilabel>Processes</guilabel> tab displays the following columns by "
 "default:"
 msgstr ""
+"Cilnē <guilabel>Procesi</guilabel> procesi ir sakārtoti tabulā. Tabulas "
+"rindās ir informācija par procesiem. Kolonnas ir procesu informācijas lauki, "
+"piemēram, procesa īpašnieka lietotājvārds, procesa pašlaik izmantotās "
+"atmiņas apjoms u. c. Pēc noklusējuma cilnē <guilabel>Procesi</guilabel> no "
+"kreisās uz labo ir redzamas šādas kolonnas:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:457
@@ -535,12 +603,12 @@ msgstr "Statuss"
 #. (itstool) path: listitem/para
 #: C/index.docbook:463
 msgid "%CPU"
-msgstr ""
+msgstr "%CPU"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:466
 msgid "Nice"
-msgstr "Jaukums"
+msgstr "Nice"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:469
@@ -560,27 +628,27 @@ msgstr "Gaidīšanas kanāls"
 #. (itstool) path: listitem/para
 #: C/index.docbook:478
 msgid "Disk Read Total"
-msgstr ""
+msgstr "Kopā lasīts no diska"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:481
 msgid "Disk Write Total"
-msgstr ""
+msgstr "Kopā rakstīts diskā"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:484
 msgid "Disk Read"
-msgstr ""
+msgstr "Lasīšana no diska"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:487
 msgid "Disk Write"
-msgstr ""
+msgstr "Rakstīšana diskā"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:490
 msgid "Unit"
-msgstr ""
+msgstr "Vienība"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:493
@@ -593,11 +661,13 @@ msgid ""
 "For information about how to change the columns displayed in the process "
 "list, see <xref linkend=\"mate-system-monitor-prefs-proclist\"/>."
 msgstr ""
+"Lai uzzinātu, kā mainīt procesu sarakstā redzamās kolonnas, skatiet <xref "
+"linkend=\"mate-system-monitor-prefs-proclist\"/>."
 
 #. (itstool) path: sect3/title
 #: C/index.docbook:501
 msgid "Parent Processes and Child Processes"
-msgstr ""
+msgstr "Vecākprocesi un bērnprocesi"
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:502
@@ -609,11 +679,16 @@ msgid ""
 "behavior, see <xref linkend=\"mate-system-monitor-modify-processlist-"
 "viewdeps\"/>."
 msgstr ""
+"Vecākprocess ir process, kas palaiž citu procesu. Palaistais process ir "
+"sākotnējā vecākprocesa bērnprocess. Pēc noklusējuma <application>Sistēmas "
+"pārraugs</application> procesu atkarības nerāda. Kā mainīt noklusējuma "
+"attēlojumu, skatiet <xref linkend=\"mate-system-monitor-modify-processlist-"
+"viewdeps\"/>."
 
 #. (itstool) path: sect3/title
 #: C/index.docbook:508
 msgid "Process Priority and Nice Values"
-msgstr ""
+msgstr "Procesu prioritāte un nice vērtības"
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:509
@@ -622,28 +697,31 @@ msgid ""
 "priority processes. Child processes generally inherit their priority from "
 "their parent process."
 msgstr ""
+"Procesi darbojas prioritātes secībā: augstas prioritātes procesi darbojas "
+"pirms zemas prioritātes procesiem. Bērnprocesi prioritāti parasti manto no "
+"vecākprocesa."
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:512
 msgid ""
 "The priority of a process is set by the nice value of the process, as "
 "follows:"
-msgstr ""
+msgstr "Procesa prioritāti nosaka tā nice vērtība šādi:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:517
 msgid "A nice value of 0 means that the process has normal priority."
-msgstr ""
+msgstr "Nice vērtība 0 nozīmē, ka procesam ir parasta prioritāte."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:522
 msgid "The higher the nice value, the lower the priority."
-msgstr ""
+msgstr "Jo augstāka nice vērtība, jo zemāka prioritāte."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:527
 msgid "The lower the nice value, the higher the priority."
-msgstr ""
+msgstr "Jo zemāka nice vērtība, jo augstāka prioritāte."
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:532
@@ -651,16 +729,18 @@ msgid ""
 "For information about how to change the priority of a process, see <xref "
 "linkend=\"mate-system-monitor-change-priority\"/>."
 msgstr ""
+"Lai uzzinātu, kā mainīt procesa prioritāti, skatiet <xref linkend=\"mate-"
+"system-monitor-change-priority\"/>."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:540
 msgid "To Sort the Process List"
-msgstr ""
+msgstr "Procesu saraksta kārtošana"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:541
 msgid "To sort the process list, perform the following steps:"
-msgstr ""
+msgstr "Lai sakārtotu procesu sarakstu, veiciet šādas darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:546 C/index.docbook:581 C/index.docbook:604
@@ -669,6 +749,7 @@ msgstr ""
 msgid ""
 "Select the <guilabel>Processes</guilabel> tab to display the process list."
 msgstr ""
+"Atlasiet cilni <guilabel>Procesi</guilabel>, lai parādītu procesu sarakstu."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:551
@@ -677,6 +758,9 @@ msgid ""
 " the processes in reverse alphabetical order, click on the <guilabel>Process"
 " Name</guilabel> column header."
 msgstr ""
+"Pēc noklusējuma procesi ir sarakstīti pēc nosaukuma alfabētiskā secībā. Lai "
+"sarakstītu procesus apgrieztā alfabētiskā secībā, noklikšķiniet uz kolonnas "
+"galvenes <guilabel>Procesa nosaukums</guilabel>."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:556
@@ -684,6 +768,8 @@ msgid ""
 "Click on any column header to sort the processes by the information in that "
 "column, in alphabetical or numerical order."
 msgstr ""
+"Noklikšķiniet uz jebkuras kolonnas galvenes, lai sakārtotu procesus pēc "
+"informācijas šajā kolonnā, alfabētiskā vai skaitliskā secībā."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:561
@@ -691,27 +777,29 @@ msgid ""
 "Click again on the column header to sort the data in reverse alphabetical or"
 " reverse numerical order."
 msgstr ""
+"Noklikšķiniet vēlreiz uz kolonnas galvenes, lai sakārtotu datus apgrieztā "
+"alfabētiskā vai skaitliskā secībā."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:569
 msgid "To Modify the Contents of the Process List"
-msgstr ""
+msgstr "Procesu saraksta satura mainīšana"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:570
 msgid "You can modify the contents of the process list in several ways."
-msgstr ""
+msgstr "Procesu saraksta saturu var mainīt vairākos veidos."
 
 #. (itstool) path: sect3/title
 #: C/index.docbook:575
 msgid "To Show All Processes"
-msgstr ""
+msgstr "Visu procesu rādīšana"
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:576
 msgid ""
 "To show all processes in the process list, perform the following steps:"
-msgstr ""
+msgstr "Lai rādītu visus procesus procesu sarakstā, veiciet šādas darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:586
@@ -719,18 +807,20 @@ msgid ""
 "Choose <menuchoice> <guimenu>View</guimenu> <guimenuitem>All "
 "Processes</guimenuitem> </menuchoice>."
 msgstr ""
+"Izvēlieties <menuchoice> <guimenu>Skats</guimenu> <guimenuitem>Visi procesi</"
+"guimenuitem> </menuchoice>."
 
 #. (itstool) path: sect3/title
 #: C/index.docbook:598
 msgid "To Show Only Processes Owned by the Current User"
-msgstr ""
+msgstr "Tikai pašreizējā lietotāja procesu rādīšana"
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:599
 msgid ""
 "To show only the processes that are owned by the current user, perform the "
 "following steps:"
-msgstr ""
+msgstr "Lai rādītu tikai pašreizējā lietotāja procesus, veiciet šādas darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:609
@@ -738,11 +828,13 @@ msgid ""
 "Choose <menuchoice> <guimenu>View</guimenu> <guimenuitem>My "
 "Processes</guimenuitem> </menuchoice>."
 msgstr ""
+"Izvēlieties <menuchoice> <guimenu>Skats</guimenu> <guimenuitem>Mani procesi</"
+"guimenuitem> </menuchoice>."
 
 #. (itstool) path: sect3/title
 #: C/index.docbook:621
 msgid "To Show Only Active Processes"
-msgstr ""
+msgstr "Tikai aktīvo procesu rādīšana"
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:622
@@ -750,6 +842,7 @@ msgid ""
 "To show only the active processes in the process list, perform the following"
 " steps:"
 msgstr ""
+"Lai rādītu tikai aktīvos procesus procesu sarakstā, veiciet šādas darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:632
@@ -757,18 +850,20 @@ msgid ""
 "Choose <menuchoice> <guimenu>View</guimenu> <guimenuitem>Active "
 "Processes</guimenuitem> </menuchoice>."
 msgstr ""
+"Izvēlieties <menuchoice> <guimenu>Skats</guimenu> <guimenuitem>Aktīvie "
+"procesi</guimenuitem> </menuchoice>."
 
 #. (itstool) path: sect3/title
 #: C/index.docbook:644
 msgid "To Show Dependencies"
-msgstr ""
+msgstr "Atkarību rādīšana"
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:645
 msgid ""
 "To show process dependencies in the process list, perform the following "
 "steps:"
-msgstr ""
+msgstr "Lai rādītu procesu atkarības procesu sarakstā, veiciet šādas darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:655
@@ -776,6 +871,8 @@ msgid ""
 "Choose "
 "<menuchoice><guimenu>View</guimenu><guimenuitem>Dependencies</guimenuitem></menuchoice>."
 msgstr ""
+"Izvēlieties <menuchoice><guimenu>Skats</guimenu><guimenuitem>Atkarības</"
+"guimenuitem></menuchoice>."
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:660
@@ -783,6 +880,8 @@ msgid ""
 "If the <guimenuitem>Dependencies</guimenuitem> menu item is selected, the "
 "processes are listed as follows:"
 msgstr ""
+"Ja ir atlasīts izvēlnes vienums <guimenuitem>Atkarības</guimenuitem>, "
+"procesi tiek uzskaitīti šādi:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:665
@@ -791,42 +890,45 @@ msgid ""
 "process name. Click on the triangle symbol to show or hide the associated "
 "child processes."
 msgstr ""
+"Vecākprocesi ir atzīmēti ar trijstūra simbolu pa kreisi no procesa "
+"nosaukuma. Noklikšķiniet uz trijstūra simbola, lai parādītu vai paslēptu "
+"saistītos bērnprocesus."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:670
 msgid "Child processes are indented, and listed with their parent process."
-msgstr ""
+msgstr "Bērnprocesi ir atkāpti un rādīti kopā ar savu vecākprocesu."
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:675
 msgid ""
 "If the <guimenuitem>Dependencies</guimenuitem> menu item is not selected:"
-msgstr ""
+msgstr "Ja izvēlnes vienums <guimenuitem>Atkarības</guimenuitem> nav atlasīts:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:680
 msgid "Parent processes and child processes are not distinguishable."
-msgstr ""
+msgstr "Vecākprocesus un bērnprocesus nevar atšķirt."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:685
 msgid "All processes are listed in alphabetical order."
-msgstr ""
+msgstr "Visi procesi ir sakārtoti alfabētiskā secībā."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:695
 msgid "To Display Memory Maps for a Process"
-msgstr ""
+msgstr "Procesa atmiņas karšu parādīšana"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:696
 msgid "To display memory maps for a process, perform the following steps:"
-msgstr ""
+msgstr "Lai parādītu procesa atmiņas kartes, veiciet šādas darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:706
 msgid "Select the process in the process list."
-msgstr ""
+msgstr "Atlasiet procesu procesu sarakstā."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:711
@@ -835,6 +937,9 @@ msgid ""
 "Maps</guimenuitem></menuchoice>, or perform a right-click and choose "
 "<menuchoice><guimenu>Memory Maps</guimenu></menuchoice>."
 msgstr ""
+"Izvēlieties <menuchoice><guimenu>Skats</guimenu><guimenuitem>Atmiņas kartes</"
+"guimenuitem></menuchoice> vai noklikšķiniet ar peles labo pogu un "
+"izvēlieties <menuchoice><guimenu>Atmiņas kartes</guimenu></menuchoice>."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:716
@@ -844,11 +949,15 @@ msgid ""
 "table. From left to right, the <guilabel>Memory Maps</guilabel> dialog "
 "displays the following columns:"
 msgstr ""
+"Dialoglodziņā <guilabel>Atmiņas kartes</guilabel> informācija tiek rādīta "
+"tabulas formātā. Procesa nosaukums ir parādīts virs atmiņas karšu tabulas. "
+"No kreisās uz labo pusi dialoglodziņā <guilabel>Atmiņas kartes</guilabel> "
+"tiek rādītas šādas kolonnas:"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:721
 msgid "<guilabel>Filename</guilabel>"
-msgstr ""
+msgstr "<guilabel>Datnes nosaukums</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:723
@@ -858,41 +967,44 @@ msgid ""
 "that is owned by the process whose name is displayed above the memory-map "
 "table."
 msgstr ""
+"Koplietojamās bibliotēkas, ko pašlaik izmanto process, atrašanās vieta. Ja "
+"šis lauks ir tukšs, informācija šajā rindā attiecas uz atmiņu, kas pieder "
+"procesam, kura nosaukums redzams virs atmiņas karšu tabulas."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:729
 msgid "<guilabel>VM Start</guilabel>"
-msgstr ""
+msgstr "<guilabel>VA sākums</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:731
 msgid "The address at which the memory segment begins."
-msgstr ""
+msgstr "Adrese, kurā sākas atmiņas segments."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:737
 msgid "<guilabel>VM End</guilabel>"
-msgstr ""
+msgstr "<guilabel>VA beigas</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:739
 msgid "The address at which the memory segment ends."
-msgstr ""
+msgstr "Adrese, kurā beidzas atmiņas segments."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:745
 msgid "<guilabel>VM Size</guilabel>"
-msgstr ""
+msgstr "<guilabel>VA izmērs</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:747
 msgid "The size of the memory segment."
-msgstr ""
+msgstr "Atmiņas segmenta izmērs."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:753
 msgid "<guilabel>Flags</guilabel>"
-msgstr ""
+msgstr "<guilabel>Karogi</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:755
@@ -900,48 +1012,50 @@ msgid ""
 "The following flags describe the different types of memory-segment access "
 "that the process can have:"
 msgstr ""
+"Šie karogi apraksta dažādus piekļuves veidus, kādi procesam var būt atmiņas "
+"segmentam:"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:760
 msgid "p"
-msgstr ""
+msgstr "p"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:762
 msgid ""
 "The memory segment is private to the process, and is not accessible to other"
 " processes."
-msgstr ""
+msgstr "Atmiņas segments ir privāts procesam un nav pieejams citiem procesiem."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:768
 msgid "r"
-msgstr ""
+msgstr "r"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:770
 msgid "The process has permission to read from the memory segment."
-msgstr ""
+msgstr "Procesam ir atļauja lasīt no atmiņas segmenta."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:776
 msgid "s"
-msgstr ""
+msgstr "s"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:778
 msgid "The memory segment is shared with other processes."
-msgstr ""
+msgstr "Atmiņas segments ir koplietots ar citiem procesiem."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:784
 msgid "w"
-msgstr ""
+msgstr "w"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:786
 msgid "The process has permission to write into the memory segment."
-msgstr ""
+msgstr "Procesam ir atļauja rakstīt atmiņas segmentā."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:792
@@ -954,21 +1068,22 @@ msgid ""
 "The process has permission to execute instructions that are contained within"
 " the memory segment."
 msgstr ""
+"Procesam ir atļauja izpildīt instrukcijas, kas atrodas atmiņas segmentā."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:803
 msgid "<guilabel>VM Offset</guilabel>"
-msgstr ""
+msgstr "<guilabel>VA nobīde</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:805
 msgid "The virtual memory offset of the memory segment."
-msgstr ""
+msgstr "Atmiņas segmenta virtuālās atmiņas nobīde."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:811
 msgid "<guilabel>Private clean</guilabel>"
-msgstr ""
+msgstr "<guilabel>Privātā neizmainītā</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:813
@@ -976,11 +1091,12 @@ msgid ""
 "Unmodified pages since they were mapped that belong only to a specific "
 "process."
 msgstr ""
+"Lapas, kas kopš kartēšanas nav mainītas un pieder tikai konkrētam procesam."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:819
 msgid "<guilabel>Private dirty</guilabel>"
-msgstr ""
+msgstr "<guilabel>Privātā izmainītā</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:821
@@ -988,32 +1104,33 @@ msgid ""
 "Pages that have been modified since they were mapped that belong only to a "
 "specific process."
 msgstr ""
+"Lapas, kas kopš kartēšanas ir mainītas un pieder tikai konkrētam procesam."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:827
 msgid "<guilabel>Shared clean</guilabel>"
-msgstr ""
+msgstr "<guilabel>Koplietotā neizmainītā</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:829
 msgid "Unmodified pages that are shared by multiple processes."
-msgstr ""
+msgstr "Nemainītas lapas, ko koplieto vairāki procesi."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:835
 msgid "<guilabel>Shared dirty</guilabel>"
-msgstr ""
+msgstr "<guilabel>Koplietotā izmainītā</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:837
 msgid "Modified pages that are shared by multiple processes."
-msgstr ""
+msgstr "Mainītas lapas, ko koplieto vairāki procesi."
 
 #. (itstool) path: varlistentry/term
 #. (itstool) path: listitem/para
 #: C/index.docbook:843 C/index.docbook:1537
 msgid "<guilabel>Device</guilabel>"
-msgstr ""
+msgstr "<guilabel>Ierīce</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:845
@@ -1021,18 +1138,20 @@ msgid ""
 "The major and minor device numbers of the device on which the shared library"
 " filename is located."
 msgstr ""
+"Tās ierīces galvenais un papildu numurs, kurā atrodas koplietojamās "
+"bibliotēkas datne."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:851
 msgid "<guilabel>Inode</guilabel>"
-msgstr ""
+msgstr "<guilabel>I-mezgls</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:853
 msgid ""
 "The inode on the device from which the shared library location is loaded "
 "into memory."
-msgstr ""
+msgstr "I-mezgls ierīcē, no kuras koplietojamā bibliotēka ielādēta atmiņā."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:859
@@ -1041,6 +1160,10 @@ msgid ""
 "column, in alphabetical or numerical order. Click again on the column header"
 " to sort the data in reverse alphabetical or reverse numerical order."
 msgstr ""
+"Noklikšķiniet uz jebkuras kolonnas galvenes, lai sakārtotu datus pēc šīs "
+"kolonnas informācijas alfabētiskā vai skaitliskā secībā. Noklikšķiniet "
+"atkārtoti uz kolonnas galvenes, lai sakārtotu datus apgrieztā alfabētiskā "
+"vai skaitliskā secībā."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:862
@@ -1048,21 +1171,23 @@ msgid ""
 "Click <guibutton>Close</guibutton> to close the <guilabel>Memory "
 "Maps</guilabel> dialog."
 msgstr ""
+"Noklikšķiniet uz <guibutton>Aizvērt</guibutton>, lai aizvērtu <guilabel>"
+"Atmiņas kartes</guilabel> dialoglodziņu."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:868
 msgid "To Change the Priority of a Process"
-msgstr ""
+msgstr "Procesa prioritātes maiņa"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:869
 msgid "To change the priority of a process, perform the following steps:"
-msgstr ""
+msgstr "Lai mainītu procesa prioritāti, veiciet šādas darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:879
 msgid "Select the process for which you want to change the priority."
-msgstr ""
+msgstr "Atlasiet procesu, kura prioritāti vēlaties mainīt."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:884
@@ -1075,11 +1200,17 @@ msgid ""
 "<guilabel>Change Priority</guilabel> dialog is displayed, and continue as "
 "follows."
 msgstr ""
+"Atlasiet prioritāti izvēlnē <menuchoice><guimenu>Rediģēt</guimenu>"
+"<guimenuitem>Mainīt prioritāti</guimenuitem></menuchoice> vai noklikšķiniet "
+"ar peles labo pogu un izvēlieties <menuchoice><guimenu>Mainīt prioritāti</"
+"guimenu></menuchoice>. Ja izvēlaties vienumu <guimenuitem>Pielāgota</"
+"guimenuitem>, tiek parādīts dialoglodziņš <guilabel>Mainīt prioritāti</"
+"guilabel> — turpiniet šādi."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:889
 msgid "Use the slider to set the nice value of the process."
-msgstr ""
+msgstr "Izmantojiet slīdni, lai iestatītu procesa nice vērtību."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:892
@@ -1087,6 +1218,8 @@ msgid ""
 "The nice value sets the priority of the process: the lower the nice value, "
 "the higher the priority."
 msgstr ""
+"Nice vērtība nosaka procesa prioritāti: jo zemāka nice vērtība, jo augstāka "
+"prioritāte."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:895
@@ -1094,26 +1227,28 @@ msgid ""
 "To specify a nice value lower than zero, non-root users must enter the root "
 "password."
 msgstr ""
+"Lai norādītu nice vērtību, kas mazāka par nulli, lietotājiem, kuri nav root, "
+"jāievada root parole."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:900
 msgid "Click on the <guibutton>Change Priority</guibutton> button."
-msgstr ""
+msgstr "Noklikšķiniet uz pogas <guibutton>Mainīt prioritāti</guibutton>."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:909
 msgid "To End a Process"
-msgstr ""
+msgstr "Procesa beigšana"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:910
 msgid "To end a process, perform the following steps:"
-msgstr ""
+msgstr "Lai beigtu procesu, veiciet šīs darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:920
 msgid "Select the process that you want to end."
-msgstr ""
+msgstr "Atlasiet procesu, kuru vēlaties beigt."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:925
@@ -1123,6 +1258,10 @@ msgid ""
 "<menuchoice><guimenu>End Process</guimenu></menuchoice>, or click on the "
 "<guibutton>End Process</guibutton> button."
 msgstr ""
+"Izvēlieties <menuchoice><guimenu>Rediģēt</guimenu><guimenuitem>Beigt "
+"procesu</guimenuitem></menuchoice>, noklikšķiniet ar peles labo pogu un "
+"izvēlieties <menuchoice><guimenu>Beigt procesu</guimenu></menuchoice> vai "
+"noklikšķiniet uz pogas <guibutton>Beigt procesu</guibutton>."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:928 C/index.docbook:963
@@ -1131,6 +1270,9 @@ msgid ""
 "display or hide the confirmation alert, see <xref linkend=\"mate-system-"
 "monitor-prefs-proclist\"/>."
 msgstr ""
+"Pēc noklusējuma tiek parādīts apstiprinājuma brīdinājums. Kā parādīt vai "
+"paslēpt apstiprinājuma brīdinājumu, skatiet <xref linkend=\"mate-system-"
+"monitor-prefs-proclist\"/>."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:933
@@ -1139,26 +1281,29 @@ msgid ""
 "want to end the process. <application>System Monitor</application> forces "
 "the process to finish normally."
 msgstr ""
+"Noklikšķiniet uz pogas <guibutton>Beigt procesu</guibutton>, lai "
+"apstiprinātu procesa beigšanu. <application>Sistēmas pārraugs</application> "
+"liek procesam normāli beigt darbu."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:938
 msgid "This is the preferred way to stop a process."
-msgstr ""
+msgstr "Šis ir ieteicamais veids, kā apturēt procesu."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:944
 msgid "To Terminate a Process"
-msgstr ""
+msgstr "Procesa nobeigšana"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:945
 msgid "To terminate a process, perform the following steps:"
-msgstr ""
+msgstr "Lai nobeigtu procesu, veiciet šīs darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:955
 msgid "Select the process that you want to terminate."
-msgstr ""
+msgstr "Atlasiet procesu, kuru vēlaties nobeigt."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:960
@@ -1167,6 +1312,9 @@ msgid ""
 "Process</guimenuitem></menuchoice>, or perform a right-click and choose "
 "<menuchoice><guimenu>Kill Process</guimenu></menuchoice>."
 msgstr ""
+"Izvēlieties <menuchoice><guimenu>Rediģēt</guimenu><guimenuitem>Nobeigt "
+"procesu</guimenuitem></menuchoice> vai noklikšķiniet ar peles labo pogu un "
+"izvēlieties <menuchoice><guimenu>Nobeigt procesu</guimenu></menuchoice>."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:968
@@ -1175,6 +1323,9 @@ msgid ""
 "want to terminate the process. <application>System Monitor</application> "
 "forces the process to finish immediately."
 msgstr ""
+"Noklikšķiniet uz pogas <guibutton>Nobeigt procesu</guibutton>, lai "
+"apstiprinātu procesa nobeigšanu. <application>Sistēmas pārraugs</"
+"application> liek procesam nekavējoties beigt darbu."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:973
@@ -1182,16 +1333,19 @@ msgid ""
 "You usually terminate a process only if you cannot end the process normally "
 "as described in <xref linkend=\"mate-system-monitor-end-process\"/>."
 msgstr ""
+"Procesu parasti nobeidz tikai tad, ja to nevar beigt normāli, kā aprakstīts "
+"<xref linkend=\"mate-system-monitor-end-process\"/>."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:979
 msgid "To Monitor CPU Usage"
-msgstr ""
+msgstr "CPU lietojuma pārraudzība"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:980
 msgid "To monitor CPU usage, select the <guilabel>Resources</guilabel> tab."
 msgstr ""
+"Lai pārraudzītu CPU lietojumu, atlasiet cilni <guilabel>Resursi</guilabel>."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:983
@@ -1200,11 +1354,14 @@ msgid ""
 "graphical format. Underneath the graph, <application>System "
 "Monitor</application> also displays the current CPU usage, as a percentage."
 msgstr ""
+"<application>Sistēmas pārraugs</application> grafiski attēlo CPU lietojuma "
+"vēsturi. Zem grafika <application>Sistēmas pārraugs</application> rāda arī "
+"pašreizējo CPU lietojumu procentos."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:990
 msgid "To Monitor Memory and Swap Usage"
-msgstr ""
+msgstr "Atmiņas un maiņatmiņas lietojuma pārraudzība"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:991
@@ -1212,6 +1369,8 @@ msgid ""
 "To monitor memory and swap usage, select the <guilabel>Resources</guilabel> "
 "tab."
 msgstr ""
+"Lai pārraudzītu atmiņas un maiņatmiņas lietojumu, atlasiet cilni <guilabel>"
+"Resursi</guilabel>."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:994
@@ -1221,27 +1380,31 @@ msgid ""
 "<application>System Monitor</application> also displays the following "
 "numerical values:"
 msgstr ""
+"<application>Sistēmas pārraugs</application> grafiski attēlo atmiņas un "
+"maiņatmiņas lietojuma vēsturi. Zem grafika <application>Sistēmas pārraugs</"
+"application> rāda arī šādas skaitliskās vērtības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:999
 msgid "Used memory out of total memory"
-msgstr ""
+msgstr "Izmantotā atmiņa no kopējās atmiņas"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1004
 msgid "Used swap out of total swap"
-msgstr ""
+msgstr "Izmantotā maiņatmiņa no kopējās maiņatmiņas"
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:1013
 msgid "To Monitor Network Activity"
-msgstr ""
+msgstr "Tīkla darbības pārraudzība"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:1014
 msgid ""
 "To monitor network activity, select the <guilabel>Resources</guilabel> tab."
 msgstr ""
+"Lai pārraudzītu tīkla darbību, atlasiet cilni <guilabel>Resursi</guilabel>."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:1017
@@ -1250,27 +1413,32 @@ msgid ""
 "graphical format. Underneath the graph, <application>System "
 "Monitor</application> also displays the following numerical values:"
 msgstr ""
+"<application>Sistēmas pārraugs</application> grafiski attēlo tīkla vēsturi. "
+"Zem grafika <application>Sistēmas pārraugs</application> rāda arī šādas "
+"skaitliskās vērtības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1022
 msgid "Received data per second and total"
-msgstr ""
+msgstr "Saņemtie dati sekundē un kopā"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1027
 msgid "Sent data per second and total"
-msgstr ""
+msgstr "Nosūtītie dati sekundē un kopā"
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:1035
 msgid "To Monitor File Systems"
-msgstr ""
+msgstr "Datņu sistēmu pārraudzība"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:1036
 msgid ""
 "To monitor file systems, select the <guilabel>File Systems</guilabel> tab."
 msgstr ""
+"Lai pārraudzītu datņu sistēmas, atlasiet cilni <guilabel>Failsistēmas</"
+"guilabel>."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:1039
@@ -1279,6 +1447,8 @@ msgid ""
 "tabular format. From left to right, the table displays the following "
 "columns:"
 msgstr ""
+"<application>Sistēmas pārraugs</application> rāda montētās datņu sistēmas "
+"tabulā. Tabulā no kreisās uz labo ir šādas kolonnas:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1044
@@ -1321,23 +1491,25 @@ msgid ""
 "For information about how to change the columns displayed in the file "
 "systems list, see <xref linkend=\"mate-system-monitor-prefs-fs\"/>."
 msgstr ""
+"Lai uzzinātu, kā mainīt kolonnas, kas parādītas datņu sistēmu sarakstā, "
+"skatiet <xref linkend=\"mate-system-monitor-prefs-fs\"/>."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:1071
 msgid "To Customize the Resources Tabbed Section"
-msgstr ""
+msgstr "Resursu cilnes sadaļas pielāgošana"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:1072
 msgid ""
 "You can customize the <guilabel>Resources</guilabel> tabbed section in the "
 "following ways:"
-msgstr ""
+msgstr "Cilni <guilabel>Resursi</guilabel> var pielāgot šādi:"
 
 #. (itstool) path: sect3/title
 #: C/index.docbook:1091
 msgid "To Change the Line Colors of the CPU Graph"
-msgstr ""
+msgstr "CPU grafika līniju krāsu maiņa"
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:1092
@@ -1345,6 +1517,8 @@ msgid ""
 "To change the color of the lines that represents CPU usage in the "
 "<guilabel>CPU History</guilabel> graph, perform the following steps:"
 msgstr ""
+"Lai mainītu to līniju krāsu, kas grafikā <guilabel>CPU vēsture</guilabel> "
+"attēlo CPU lietojumu, veiciet šīs darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1097 C/index.docbook:1126 C/index.docbook:1155
@@ -1353,6 +1527,9 @@ msgid ""
 "Monitor</guilabel> window, to display the graphs and table that provide "
 "information about the usage of system resources."
 msgstr ""
+"Logā <guilabel>Sistēmas pārraugs</guilabel> atlasiet cilni <guilabel>"
+"Resursi</guilabel>, lai parādītu grafikus un tabulu ar informāciju par "
+"sistēmas resursu lietojumu."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1102
@@ -1360,6 +1537,8 @@ msgid ""
 "Click on the <guibutton>CPU</guibutton> color button. The <guilabel>Pick a "
 "color</guilabel> dialog is displayed."
 msgstr ""
+"Noklikšķiniet uz krāsas pogas <guibutton>CPU</guibutton>. Tiek parādīts "
+"dialoglodziņš <guilabel>Izvēlieties krāsu</guilabel>."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1107 C/index.docbook:1136 C/index.docbook:1165
@@ -1367,6 +1546,8 @@ msgid ""
 "Choose a color from the <guilabel>Palette</guilabel>, or use the color wheel"
 " or the spin boxes to customize the color."
 msgstr ""
+"Izvēlieties krāsu sadaļā <guilabel>Palete</guilabel> vai pielāgojiet krāsu "
+"ar krāsu apli vai skaitļu laukiem."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1112 C/index.docbook:1141 C/index.docbook:1170
@@ -1374,11 +1555,13 @@ msgid ""
 "Click <guibutton>OK</guibutton> to close the <guilabel>Pick a "
 "color</guilabel> dialog."
 msgstr ""
+"Noklikšķiniet uz <guibutton>Labi</guibutton>, lai aizvērtu dialoglodziņu "
+"<guilabel>Izvēlieties krāsu</guilabel>."
 
 #. (itstool) path: sect3/title
 #: C/index.docbook:1120
 msgid "To Change the Line Colors of the Memory and Swap Graph"
-msgstr ""
+msgstr "Atmiņas un maiņatmiņas grafika līniju krāsu maiņa"
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:1121
@@ -1387,6 +1570,9 @@ msgid ""
 " <guilabel>Memory and Swap History</guilabel> graph, perform the following "
 "steps:"
 msgstr ""
+"Lai mainītu to līniju krāsu, kas grafikā <guilabel>Atmiņas un maiņatmiņas "
+"vēsture</guilabel> attēlo atmiņas un maiņatmiņas lietojumu, veiciet šīs "
+"darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1131
@@ -1394,11 +1580,14 @@ msgid ""
 "Click on the <guibutton>Memory</guibutton> or <guibutton>Swap</guibutton> "
 "button. The <guilabel>Pick a color</guilabel> dialog is displayed."
 msgstr ""
+"Noklikšķiniet uz pogas <guibutton>Atmiņa</guibutton> vai <guibutton>"
+"Maiņatmiņa</guibutton>. Tiek parādīts dialoglodziņš <guilabel>Izvēlieties "
+"krāsu</guilabel>."
 
 #. (itstool) path: sect3/title
 #: C/index.docbook:1149
 msgid "To Change the Line Colors of the Network Graph"
-msgstr ""
+msgstr "Tīkla grafika līniju krāsu maiņa"
 
 #. (itstool) path: sect3/para
 #: C/index.docbook:1150
@@ -1406,6 +1595,8 @@ msgid ""
 "To change the color of the lines that represent network usage in the "
 "<guilabel>Network History</guilabel> graph, perform the following steps:"
 msgstr ""
+"Lai mainītu to līniju krāsu, kas grafikā <guilabel>Tīkla vēsture</guilabel> "
+"attēlo tīkla lietojumu, veiciet šīs darbības:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1160
@@ -1413,6 +1604,9 @@ msgid ""
 "Click on the <guilabel>Receiving</guilabel> or <guilabel>Sending</guilabel> "
 "button. The <guilabel>Pick a color</guilabel> dialog is displayed."
 msgstr ""
+"Noklikšķiniet uz pogas <guilabel>Saņem</guilabel> vai <guilabel>Nosūta</"
+"guilabel>. Tiek parādīts dialoglodziņš <guilabel>Izvēlieties krāsu</guilabel>"
+"."
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:1182
@@ -1427,6 +1621,10 @@ msgid ""
 " The <guilabel>Preferences</guilabel> dialog contains the following tabbed "
 "sections:"
 msgstr ""
+"Lai iestatītu <application>Sistēmas pārraugu</application>, izvēlieties "
+"<menuchoice><guimenu>Rediģēt</guimenu><guimenuitem>Iestatījumi</guimenuitem>"
+"</menuchoice>. Dialoglodziņā <guilabel>Iestatījumi</guilabel> ir šādas "
+"cilnes:"
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:1198
@@ -1436,34 +1634,34 @@ msgstr "Procesi"
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:1201
 msgid "<guilabel>Behavior</guilabel>"
-msgstr ""
+msgstr "<guilabel>Uzvedība</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1207 C/index.docbook:1480 C/index.docbook:1509
 msgid "<guilabel>Update interval in seconds</guilabel>"
-msgstr ""
+msgstr "<guilabel>Atjaunināšanas intervāls sekundēs</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1210
 msgid ""
 "Use this spin box to specify the interval at which you want to update the "
 "process list."
-msgstr ""
+msgstr "Šajā skaitļa laukā norādiet, cik bieži atjaunināt procesu sarakstu."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1215
 msgid "<guilabel>Enable smooth refresh</guilabel>"
-msgstr ""
+msgstr "<guilabel>Iespējot gludu atsvaidzināšanu</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1218
 msgid "Select this option to refresh smoothly."
-msgstr ""
+msgstr "Atlasiet šo iespēju, lai atsvaidzināšana būtu gluda."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1223
 msgid "<guilabel>Alert before ending or killing processes</guilabel>"
-msgstr ""
+msgstr "<guilabel>Brīdināt pirms procesu beigšanas vai nobeigšanas</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1226
@@ -1471,11 +1669,13 @@ msgid ""
 "Select this option to display a confirmation alert when you end a process or"
 " terminate a process."
 msgstr ""
+"Atlasiet šo iespēju, lai, beidzot vai nobeidzot procesu, tiktu parādīts "
+"apstiprinājuma brīdinājums."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1231
 msgid "<guilabel>Divide CPU usage by CPU count</guilabel>"
-msgstr ""
+msgstr "<guilabel>Dalīt CPU lietojumu ar CPU skaitu</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1234
@@ -1483,23 +1683,25 @@ msgid ""
 "Select this to divide each process' CPU% in the Processes table by the "
 "number of CPUs."
 msgstr ""
+"Atlasiet šo, lai procesu tabulā katra procesa CPU% tiktu dalīts ar CPU "
+"skaitu."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:1242 C/index.docbook:1528
 msgid "<guilabel>Information Fields</guilabel>"
-msgstr ""
+msgstr "<guilabel>Informācijas lauki</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1246
 msgid ""
 "Use the following options to select which fields are displayed in the "
 "process list:"
-msgstr ""
+msgstr "Ar šīm iespējām atlasiet, kuri lauki redzami procesu sarakstā:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1251
 msgid "<guilabel>Process Name</guilabel>"
-msgstr ""
+msgstr "<guilabel>Procesa nosaukums</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1254
@@ -1508,22 +1710,24 @@ msgid ""
 "contain an icon to indicate the application that is associated with the "
 "process."
 msgstr ""
+"Atlasiet šo opciju, lai rādītu procesa nosaukumu. Šajā kolonnā var būt arī "
+"ikona, kas norāda ar procesu saistīto lietotni."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1259
 msgid "<guilabel>User</guilabel>"
-msgstr ""
+msgstr "<guilabel>Lietotājs</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1262
 msgid ""
 "Select this option to display the name of the user who owns the process."
-msgstr ""
+msgstr "Atlasiet šo opciju, lai rādītu procesa īpašnieka lietotājvārdu."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1267
 msgid "<guilabel>Status</guilabel>"
-msgstr ""
+msgstr "<guilabel>Statuss</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1270
@@ -1531,11 +1735,13 @@ msgid ""
 "Select this option to display the current status of the process: sleeping or"
 " running."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu procesa pašreizējo stāvokli: guļ vai "
+"darbojas."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1275
 msgid "<guilabel>Virtual Memory</guilabel>"
-msgstr ""
+msgstr "<guilabel>Virtuālā atmiņa</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1278
@@ -1543,11 +1749,13 @@ msgid ""
 "Select this option to display the amount of virtual memory that is allocated"
 " to the process."
 msgstr ""
+"Atlasiet šo opciju, lai parādītu procesam piešķirtās virtuālās atmiņas "
+"apjomu."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1283
 msgid "<guilabel>Resident Memory</guilabel>"
-msgstr ""
+msgstr "<guilabel>Rezidentā atmiņa</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1286
@@ -1555,23 +1763,24 @@ msgid ""
 "Select this option to display the amount of physical memory that is "
 "allocated to the process."
 msgstr ""
+"Atlasiet šo opciju, lai parādītu procesam piešķirtās fiziskās atmiņas apjomu."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1291
 msgid "<guilabel>Writable Memory</guilabel>"
-msgstr ""
+msgstr "<guilabel>Rakstāmā atmiņa</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1294
 msgid ""
 "Select this option to display the amount of memory that can be written by "
 "the process."
-msgstr ""
+msgstr "Atlasiet šo iespēju, lai rādītu, cik daudz atmiņas process var rakstīt."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1299
 msgid "<guilabel>Shared Memory</guilabel>"
-msgstr ""
+msgstr "<guilabel>Koplietotā atmiņa</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1302
@@ -1580,11 +1789,13 @@ msgid ""
 "to the process. Shared memory is memory that can be accessed by another "
 "process."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu procesam piešķirtās koplietojamās atmiņas "
+"apjomu. Koplietojamā atmiņa ir atmiņa, kurai var piekļūt arī citi procesi."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1307
 msgid "<guilabel>X Server Memory</guilabel>"
-msgstr ""
+msgstr "<guilabel>X servera atmiņa</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1310
@@ -1592,11 +1803,12 @@ msgid ""
 "Select this option to display the amount of X server memory that is used by "
 "the process."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu, cik daudz X servera atmiņas izmanto process."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1315
 msgid "<guilabel>% CPU</guilabel>"
-msgstr ""
+msgstr "<guilabel>% CPU</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1318
@@ -1604,11 +1816,13 @@ msgid ""
 "Select this option to display the percentage of CPU time currently being "
 "used by the process."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu, cik procentu CPU laika process izmanto "
+"pašlaik."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1323
 msgid "<guilabel>CPU Time</guilabel>"
-msgstr ""
+msgstr "<guilabel>CPU laiks</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1326
@@ -1616,21 +1830,22 @@ msgid ""
 "Select this option to display the amount of CPU time that has been used by "
 "the process."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu, cik daudz CPU laika process ir izmantojis."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1331
 msgid "<guilabel>Started</guilabel>"
-msgstr ""
+msgstr "<guilabel>Palaists</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1334
 msgid "Select this option to display when the process began running."
-msgstr ""
+msgstr "Atlasiet šo opciju, lai parādītu, kad process sāka darboties."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1339
 msgid "<guilabel>Nice</guilabel>"
-msgstr ""
+msgstr "<guilabel>Nice</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1342
@@ -1639,11 +1854,13 @@ msgid ""
 "sets the priority of the process: the lower the nice value, the higher the "
 "priority."
 msgstr ""
+"Atlasiet šo opciju, lai parādītu procesa nice vērtību. Nice vērtība nosaka "
+"procesa prioritāti: jo zemāka nice vērtība, jo augstāka prioritāte."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1347
 msgid "<guilabel>ID</guilabel>"
-msgstr ""
+msgstr "<guilabel>ID</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1350
@@ -1652,11 +1869,14 @@ msgid ""
 " The pid is a number that uniquely identifies the process. You can use the "
 "pid to manipulate the process on the command line."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu procesa identifikatoru jeb pid. Pid ir "
+"skaitlis, kas viennozīmīgi identificē procesu. Ar pid var vadīt procesu "
+"komandrindā."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1355
 msgid "<guilabel>Memory</guilabel>"
-msgstr ""
+msgstr "<guilabel>Atmiņa</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1358
@@ -1664,11 +1884,13 @@ msgid ""
 "Select this option to display the amount of system memory that is currently "
 "being used by the process."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu, cik daudz sistēmas atmiņas process izmanto "
+"pašlaik."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1363
 msgid "<guilabel>Security Context</guilabel>"
-msgstr ""
+msgstr "<guilabel>Drošības konteksts</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1366
@@ -1676,11 +1898,12 @@ msgid ""
 "Select this option to display the security context in which the process is "
 "running."
 msgstr ""
+"Atlasiet šo opciju, lai parādītu drošības kontekstu, kurā darbojas process."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1371
 msgid "<guilabel>Command Line</guilabel>"
-msgstr ""
+msgstr "<guilabel>Komandrinda</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1374
@@ -1688,11 +1911,13 @@ msgid ""
 "Select this option to display the command line that was used to start the "
 "process, including arguments."
 msgstr ""
+"Atlasiet šo opciju, lai parādītu komandrindu, kas tika izmantota procesa "
+"palaišanai, ieskaitot argumentus."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1379
 msgid "<guilabel>Waiting Channel</guilabel>"
-msgstr ""
+msgstr "<guilabel>Gaidīšanas kanāls</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1382
@@ -1700,22 +1925,24 @@ msgid ""
 "Select this option to display the waiting channel, whereby a process waits "
 "for a resource."
 msgstr ""
+"Atlasiet šo opciju, lai parādītu gaidīšanas kanālu, kurā process gaida "
+"resursu."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1387
 msgid "<guilabel>Control Group</guilabel>"
-msgstr ""
+msgstr "<guilabel>Vadības grupa</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1390
 msgid ""
 "Select this option to display the control group that a process belongs to."
-msgstr ""
+msgstr "Atlasiet šo iespēju, lai rādītu vadības grupu, kurai pieder process."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1395
 msgid "<guilabel>Disk Read Total</guilabel>"
-msgstr ""
+msgstr "<guilabel>Kopā lasīts no diska</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1398
@@ -1723,11 +1950,13 @@ msgid ""
 "Select this option to display the total amount of data read from the disk by"
 " a process."
 msgstr ""
+"Atlasiet šo opciju, lai parādītu kopējo datu daudzumu, ko process ir "
+"nolasījis no diska."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1403
 msgid "<guilabel>Disk Write Total</guilabel>"
-msgstr ""
+msgstr "<guilabel>Kopā rakstīts diskā</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1406
@@ -1735,11 +1964,13 @@ msgid ""
 "Select this option to display the total amount of data written to the disk "
 "by a process."
 msgstr ""
+"Atlasiet šo opciju, lai parādītu kopējo datu daudzumu, ko process ir "
+"ierakstījis diskā."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1411
 msgid "<guilabel>Disk Read</guilabel>"
-msgstr ""
+msgstr "<guilabel>Lasīšana no diska</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1414
@@ -1747,11 +1978,12 @@ msgid ""
 "Select this option to display the speed at which data is being read from the"
 " disk by a process."
 msgstr ""
+"Atlasiet šo opciju, lai parādītu ātrumu, kādā process nolasa datus no diska."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1419
 msgid "<guilabel>Disk Write</guilabel>"
-msgstr ""
+msgstr "<guilabel>Rakstīšana diskā</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1422
@@ -1759,33 +1991,34 @@ msgid ""
 "Select this option to display the speed at which data is being written to "
 "the disk by a process."
 msgstr ""
+"Atlasiet šo opciju, lai parādītu ātrumu, kādā process ieraksta datus diskā."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1427
 msgid "<guilabel>Unit</guilabel>"
-msgstr ""
+msgstr "<guilabel>Vienība</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1430
 msgid "Select this option to display the systemd unit for a process."
-msgstr ""
+msgstr "Atlasiet šo opciju, lai parādītu procesa systemd vienību."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1435
 msgid "<guilabel>Session</guilabel>"
-msgstr ""
+msgstr "<guilabel>Sesija</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1438
 msgid ""
 "Select this option to display the session under which the process is "
 "running."
-msgstr ""
+msgstr "Atlasiet šo iespēju, lai rādītu sesiju, kurā process darbojas."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1443
 msgid "<guilabel>Seat</guilabel>"
-msgstr ""
+msgstr "<guilabel>Vieta</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1446
@@ -1793,21 +2026,23 @@ msgid ""
 "Select this option to display the \"seat\" a process is assigned to. The "
 "special default seat called \"seat0\" always exists."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu „vietu” (seat), kurai piešķirts process. "
+"Īpašā noklusējuma vieta „seat0” pastāv vienmēr."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1451
 msgid "<guilabel>Owner</guilabel>"
-msgstr ""
+msgstr "<guilabel>Īpašnieks</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1454
 msgid "Select this option to display the owner of a process."
-msgstr ""
+msgstr "Atlasiet šo opciju, lai parādītu procesa īpašnieku."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1459
 msgid "<guilabel>Priority</guilabel>"
-msgstr ""
+msgstr "<guilabel>Prioritāte</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1462
@@ -1816,6 +2051,9 @@ msgid ""
 "allowed to use. A process running with higher priority can use more of the "
 "CPU compared to the one with a lower priority."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu procesa prioritāti — cik daudz CPU tas "
+"drīkst izmantot. Process ar augstāku prioritāti var izmantot vairāk CPU nekā "
+"process ar zemāku prioritāti."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:1473
@@ -1825,7 +2063,7 @@ msgstr "Resursi"
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:1476
 msgid "<guilabel>Graphs</guilabel>"
-msgstr ""
+msgstr "<guilabel>Grafiki</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1483
@@ -1833,11 +2071,13 @@ msgid ""
 "Use this spin box to specify how often you want to update the "
 "<application>System Monitor</application> graphs."
 msgstr ""
+"Šajā skaitļa laukā norādiet, cik bieži atjaunināt <application>Sistēmas "
+"pārrauga</application> grafikus."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1488
 msgid "<guilabel>Show network speed in bits</guilabel>"
-msgstr ""
+msgstr "<guilabel>Rādīt tīkla ātrumu bitos</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1491
@@ -1845,6 +2085,8 @@ msgid ""
 "Select this option to show your network speed in bits/s instead of the "
 "default bytes/s."
 msgstr ""
+"Atlasiet šo iespēju, lai tīkla ātrums tiktu rādīts bitos/s, nevis "
+"noklusējuma baitos/s."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:1502
@@ -1857,11 +2099,13 @@ msgid ""
 "Use this spin box to specify how often you want to update the <guilabel>File"
 " Systems</guilabel> table."
 msgstr ""
+"Šajā skaitļa laukā norādiet, cik bieži atjaunināt tabulu <guilabel>"
+"Failsistēmas</guilabel>."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1517
 msgid "<guilabel>Show all file systems</guilabel>"
-msgstr ""
+msgstr "<guilabel>Rādīt visas failsistēmas</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1520
@@ -1869,24 +2113,26 @@ msgid ""
 "Select this option to show all file systems, including temporary and system "
 "ones."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu visas datņu sistēmas, tostarp pagaidu un "
+"sistēmas datņu sistēmas."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1532
 msgid ""
 "Use the following options to select which fields are displayed in the file "
 "system list:"
-msgstr ""
+msgstr "Ar šīm iespējām atlasiet, kuri lauki redzami datņu sistēmu sarakstā:"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1540
 msgid ""
 "Select this option to display the location of the block file for the device."
-msgstr ""
+msgstr "Atlasiet šo iespēju, lai rādītu ierīces bloka datnes atrašanās vietu."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1545
 msgid "<guilabel>Directory</guilabel>"
-msgstr ""
+msgstr "<guilabel>Mape</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1548
@@ -1894,11 +2140,13 @@ msgid ""
 "Select this option to display the mount point (directory to access) of a "
 "device."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu ierīces montēšanas punktu (mapi, caur kuru "
+"tai piekļūst)."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1553
 msgid "<guilabel>Type</guilabel>"
-msgstr ""
+msgstr "<guilabel>Veids</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1556
@@ -1909,21 +2157,25 @@ msgid ""
 " ext2 etc. The file system type will be shown if this option is selected in "
 "case it's a supported type."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu datņu sistēmas tipu. Lielākajā daļā GNU/"
+"Linux un citu Unix tipa operētājsistēmu distribūciju kodols atbalsta daudzus "
+"datņu sistēmu tipus, piemēram, NTFS, FAT32, ext4, ext3, ext2 u. c. Ja šī "
+"iespēja ir atlasīta un tips tiek atbalstīts, tiek rādīts datņu sistēmas tips."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1561
 msgid "<guilabel>Total</guilabel>"
-msgstr ""
+msgstr "<guilabel>Kopā</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1564
 msgid "Select this option to display the total capacity of a file system."
-msgstr ""
+msgstr "Atlasiet šo opciju, lai parādītu datņu sistēmas kopējo ietilpību."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1569
 msgid "<guilabel>Free</guilabel>"
-msgstr ""
+msgstr "<guilabel>Brīvs</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1572
@@ -1931,26 +2183,27 @@ msgid ""
 "Select this option to display the amount of space not used by the file "
 "system."
 msgstr ""
+"Atlasiet šo iespēju, lai rādītu datņu sistēmā neizmantotās vietas apjomu."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1577
 msgid "<guilabel>Available</guilabel>"
-msgstr ""
+msgstr "<guilabel>Pieejams</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1580
 msgid "Select this option to display the amount of space left for use."
-msgstr ""
+msgstr "Atlasiet šo iespēju, lai rādītu atlikušās pieejamās vietas apjomu."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1585
 msgid "<guilabel>Used</guilabel>"
-msgstr ""
+msgstr "<guilabel>Izmantots</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1588
 msgid "Select this option to display the amount of used space."
-msgstr ""
+msgstr "Atlasiet šo iespēju, lai rādītu izmantotās vietas apjomu."
 
 #. (itstool) path: para/ulink
 #: C/legal.xml:9
@@ -1967,6 +2220,12 @@ msgid ""
 " of the GFDL at this <_:ulink-1/> or in the file COPYING-DOCS distributed "
 "with this manual."
 msgstr ""
+"Ir atļauts kopēt, izplatīt un/vai mainīt šo dokumentu saskaņā ar GNU Brīvās "
+"dokumentācijas licences (GFDL) 1.1. vai jebkuras vēlākas versijas "
+"noteikumiem, kā tās publicējis Brīvās programmatūras fonds, bez nemainīgajām "
+"sadaļām, bez priekšējā vāka tekstiem un bez aizmugurējā vāka tekstiem. GFDL "
+"kopiju var atrast šajā <_:ulink-1/> vai datnē COPYING-DOCS, kas tiek "
+"izplatīts kopā ar šo rokasgrāmatu."
 
 #. (itstool) path: legalnotice/para
 #: C/legal.xml:12
@@ -1976,6 +2235,10 @@ msgid ""
 "you can do so by adding a copy of the license to the manual, as described in"
 " section 6 of the license."
 msgstr ""
+"Šī rokasgrāmata ir daļa no MATE rokasgrāmatu kolekcijas, kas izplatīta "
+"saskaņā ar GFDL. Ja vēlaties izplatīt šo rokasgrāmatu atsevišķi no "
+"kolekcijas, to var izdarīt, pievienojot rokasgrāmatai licences kopiju, kā "
+"aprakstīts licences 6. sadaļā."
 
 #. (itstool) path: legalnotice/para
 #: C/legal.xml:19
@@ -1986,6 +2249,11 @@ msgid ""
 "aware of those trademarks, then the names are in capital letters or initial "
 "capital letters."
 msgstr ""
+"Daudzi nosaukumi, ko uzņēmumi lieto savu produktu un pakalpojumu "
+"atšķiršanai, ir reģistrēti kā preču zīmes. Ja šādi nosaukumi ir minēti MATE "
+"dokumentācijā un MATE dokumentācijas projekta dalībniekiem ir zināms par šīm "
+"preču zīmēm, nosaukumi ir rakstīti ar lielajiem burtiem vai ar lielo "
+"sākumburtu."
 
 #. (itstool) path: listitem/para
 #: C/legal.xml:35
@@ -2002,6 +2270,16 @@ msgid ""
 "ESSENTIAL PART OF THIS LICENSE. NO USE OF ANY DOCUMENT OR MODIFIED VERSION "
 "OF THE DOCUMENT IS AUTHORIZED HEREUNDER EXCEPT UNDER THIS DISCLAIMER; AND"
 msgstr ""
+"DOKUMENTS TIEK NODROŠINĀTS \"TĀDS, KĀDS IR\", BEZ JEBKĀDĀM TIEŠĀM VAI "
+"NETIEŠĀM GARANTIJĀM, IESKAITOT, BET NE TIKAI, GARANTIJAS, KA DOKUMENTS VAI "
+"DOKUMENTA MAINĪTĀ VERSIJA IR BEZ DEFEKTIEM, PĀRDODAMS, PIEMĒROTS KONKRĒTAM "
+"NOLŪKAM VAI NEPĀRKĀPJ TIESĪBAS. VISU RISKU PAR DOKUMENTA VAI TĀ MAINĪTĀS "
+"VERSIJAS KVALITĀTI, PRECIZITĀTI UN DARBĪBU UZŅEMATIES JŪS. JA KĀDS DOKUMENTS "
+"VAI MAINĪTĀ VERSIJA KAUT KĀDĀ ZIŅĀ IZRĀDĀS DEFEKTĪVS, JŪS (NEVIS SĀKOTNĒJAIS "
+"RAKSTĪTĀJS, AUTORS VAI KĀDS LĪDZAUTORS) UZŅEMATIES VISAS NEPIECIEŠAMĀS "
+"APKOPES, REMONTA VAI LABOJUMU IZMAKSAS. ŠĪ GARANTIJAS ATRUNA IR BŪTISKA ŠĪS "
+"LICENCES DAĻA. NEVIENA DOKUMENTA VAI TĀ MAINĪTĀS VERSIJAS LIETOŠANA SASKAŅĀ "
+"AR ŠO LICENCI NAV ATĻAUTA, IZŅEMOT SASKAŅĀ AR ŠO ATRUNU; UN"
 
 #. (itstool) path: listitem/para
 #: C/legal.xml:55
@@ -2017,6 +2295,16 @@ msgid ""
 "VERSIONS OF THE DOCUMENT, EVEN IF SUCH PARTY SHALL HAVE BEEN INFORMED OF THE"
 " POSSIBILITY OF SUCH DAMAGES."
 msgstr ""
+"NEKĀDOS APSTĀKĻOS UN SASKAŅĀ AR NEKĀDU TIESĪBU TEORIJU — NE DELIKTA "
+"(IESKAITOT NOLAIDĪBU), NE LĪGUMA, NE CITĀDI — AUTORS, SĀKOTNĒJAIS "
+"RAKSTĪTĀJS, JEBKURŠ LĪDZAUTORS VAI JEBKURŠ DOKUMENTA VAI TĀ MAINĪTĀS "
+"VERSIJAS IZPLATĪTĀJS, VAI JEBKURŠ ŠO PUŠU PIEGĀDĀTĀJS NAV ATBILDĪGS NEVIENAI "
+"PERSONAI PAR JEBKĀDIEM TIEŠIEM, NETIEŠIEM, ĪPAŠIEM, NEJAUŠIEM VAI "
+"IZRIETOŠIEM ZAUDĒJUMIEM, IESKAITOT, BET NE TIKAI, ZAUDĒJUMUS PAR REPUTĀCIJAS "
+"ZAUDĒŠANU, DARBA APSTĀŠANOS, DATORA ATTEICI VAI NEPAREIZU DARBĪBU, VAI "
+"JEBKĀDIEM CITIEM ZAUDĒJUMIEM, KAS RADUŠIES SAISTĪBĀ AR DOKUMENTA UN TĀ "
+"MAINĪTO VERSIJU LIETOŠANU, PAT JA ŠĪ PUSE IR BIJUSI INFORMĒTA PAR ŠĀDU "
+"ZAUDĒJUMU IESPĒJAMĪBU."
 
 #. (itstool) path: legalnotice/para
 #: C/legal.xml:28
@@ -2025,3 +2313,6 @@ msgid ""
 "OF THE GNU FREE DOCUMENTATION LICENSE WITH THE FURTHER UNDERSTANDING THAT: "
 "<_:orderedlist-1/>"
 msgstr ""
+"DOKUMENTS UN TĀ MAINĪTĀS VERSIJAS TIEK NODROŠINĀTAS SASKAŅĀ AR GNU BRĪVĀS "
+"DOKUMENTĀCIJAS LICENCES NOTEIKUMIEM, PAPILDUS SAPROTOT, KA: <_:orderedlist-"
+"1/>"
